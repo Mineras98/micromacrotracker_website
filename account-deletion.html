@@ -9,8 +9,8 @@
 
     body {
       font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
-      background: #0f1629;
-      color: #e2e8f0;
+      background: #F5F6F8;
+      color: #1F2328;
       min-height: 100vh;
       display: flex;
       align-items: center;
@@ -19,12 +19,13 @@
     }
 
     .card {
-      background: #1a2138;
-      border: 1px solid #2d3557;
+      background: #FFFFFF;
+      border: 1px solid #E5E7EB;
       border-radius: 20px;
       max-width: 520px;
       width: 100%;
       padding: 40px 36px;
+      box-shadow: 0 1px 2px rgba(16,24,40,.04), 0 8px 24px rgba(16,24,40,.06);
     }
 
     .logo {
@@ -37,7 +38,7 @@
     .logo-icon {
       width: 44px;
       height: 44px;
-      background: linear-gradient(135deg, #4f46e5, #7c3aed);
+      background: linear-gradient(135deg, #16A34A, #0F4C3A);
       border-radius: 12px;
       display: flex;
       align-items: center;
@@ -48,26 +49,26 @@
     .logo-text {
       font-size: 18px;
       font-weight: 700;
-      color: #f1f5f9;
+      color: #1F2328;
     }
 
     h1 {
       font-size: 22px;
       font-weight: 700;
-      color: #f1f5f9;
+      color: #1F2328;
       margin-bottom: 10px;
     }
 
     .subtitle {
-      color: #94a3b8;
+      color: #6B7280;
       font-size: 14px;
       line-height: 1.6;
       margin-bottom: 28px;
     }
 
     .method {
-      background: #252d47;
-      border: 1px solid #2d3557;
+      background: #F1F3F5;
+      border: 1px solid #E5E7EB;
       border-radius: 14px;
       padding: 20px;
       margin-bottom: 16px;
@@ -76,7 +77,7 @@
     .method-title {
       font-weight: 600;
       font-size: 15px;
-      color: #f1f5f9;
+      color: #1F2328;
       display: flex;
       align-items: center;
       gap: 10px;
@@ -84,7 +85,7 @@
     }
 
     .badge {
-      background: linear-gradient(135deg, #4f46e5, #7c3aed);
+      background: linear-gradient(135deg, #16A34A, #0F4C3A);
       color: #fff;
       font-size: 11px;
       font-weight: 700;
@@ -94,7 +95,7 @@
     }
 
     .method-body {
-      color: #94a3b8;
+      color: #6B7280;
       font-size: 13px;
       line-height: 1.6;
     }
@@ -111,13 +112,13 @@
       gap: 10px;
       margin-bottom: 6px;
       font-size: 13px;
-      color: #94a3b8;
+      color: #6B7280;
     }
 
     .steps li::before {
       content: counter(steps);
-      background: #2d3557;
-      color: #818cf8;
+      background: #E5E7EB;
+      color: #15803D;
       font-weight: 700;
       font-size: 11px;
       min-width: 20px;
@@ -132,7 +133,7 @@
 
     .divider {
       text-align: center;
-      color: #475569;
+      color: #9CA3AF;
       font-size: 12px;
       margin: 20px 0;
       position: relative;
@@ -144,7 +145,7 @@
       top: 50%;
       width: calc(50% - 24px);
       height: 1px;
-      background: #2d3557;
+      background: #E5E7EB;
     }
     .divider::before { left: 0; }
     .divider::after { right: 0; }
@@ -153,18 +154,18 @@
 
     label {
       font-size: 13px;
-      color: #94a3b8;
+      color: #6B7280;
       margin-bottom: 4px;
       display: block;
     }
 
     input, textarea {
       width: 100%;
-      background: #0f1629;
-      border: 1px solid #2d3557;
+      background: #F5F6F8;
+      border: 1px solid #E5E7EB;
       border-radius: 10px;
       padding: 12px 14px;
-      color: #f1f5f9;
+      color: #1F2328;
       font-size: 14px;
       font-family: inherit;
       outline: none;
@@ -172,7 +173,7 @@
     }
 
     input:focus, textarea:focus {
-      border-color: #6366f1;
+      border-color: #16A34A;
     }
 
     textarea { resize: vertical; min-height: 80px; }
@@ -182,7 +183,7 @@
       align-items: flex-start;
       gap: 10px;
       font-size: 13px;
-      color: #94a3b8;
+      color: #6B7280;
       line-height: 1.5;
     }
 
@@ -191,7 +192,7 @@
       height: 16px;
       margin-top: 2px;
       flex-shrink: 0;
-      accent-color: #6366f1;
+      accent-color: #16A34A;
     }
 
     button[type="submit"] {
@@ -211,22 +212,22 @@
 
     .success {
       display: none;
-      background: #052e16;
-      border: 1px solid #166534;
+      background: #ECFDF3;
+      border: 1px solid #BBF7D0;
       border-radius: 12px;
       padding: 16px;
-      color: #86efac;
+      color: #15803D;
       font-size: 14px;
       line-height: 1.5;
       text-align: center;
     }
 
     .warning {
-      background: #2d1a0e;
-      border: 1px solid #92400e;
+      background: #FEF3C7;
+      border: 1px solid #FDE68A;
       border-radius: 10px;
       padding: 12px 14px;
-      color: #fcd34d;
+      color: #92400E;
       font-size: 12px;
       line-height: 1.5;
     }
@@ -235,7 +236,7 @@
 <body>
   <div class="card">
     <div class="logo">
-      <div class="logo-icon">🥗</div>
+      <img class="logo-icon" src="/icon.png" alt="" />
       <div class="logo-text">Micro Macro Tracker</div>
     </div>
 
