@@ -1,0 +1,8 @@
+.git
+.idea
+.wrangler
+.assetsignore
+.gitignore
+wrangler.jsonc
+worker.js
+node_modules
