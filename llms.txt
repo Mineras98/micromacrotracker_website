@@ -1,6 +1,6 @@
 # Micro Macro Tracker
 
-> Micro Macro Tracker is a nutrition tracking app for Android and iOS that knows where you live. Beyond calories and macros it tracks over 40 nutrients and **antinutrients**, and adjusts them for local factors most trackers ignore: regional soil and food fortification (selenium, vitamin D in milk, fluoridated salt), the minerals in your tap water, and the vitamin D your skin makes from the sun by latitude and season. It estimates how phytates, oxalates and tannins reduce the minerals (iron, zinc, calcium, magnesium) your body actually absorbs. It includes AI photo food logging, personal weekly meal plans and cross-device sync.
+> Micro Macro Tracker is a nutrition tracking app for Android and iOS. Beyond calories and macros it tracks over 40 nutrients and **antinutrients**, and adjusts them for local factors most trackers ignore: regional soil and food fortification (selenium, vitamin D in milk, fluoridated salt), the minerals in your tap water, and the vitamin D your skin makes from the sun by latitude and season. It estimates how phytates, oxalates and tannins reduce the minerals (iron, zinc, calcium, magnesium) your body actually absorbs. It includes AI photo food logging, personal weekly meal plans and cross-device sync.
 
 ## What it does
 - **Regional adjustment**: nutrient values adapted to your region's soil and fortification rules.

@@ -3,7 +3,6 @@ Features
 Pricing
 Download
 Now on the App Store and Google Play
-The nutrition tracker that *knows where you live*
 Soil, tap water and sunlight change what you really get from your food. Micro Macro counts all of it: calories, macros and over 40 nutrients.
 Free trial · Cancel anytime
 nutrients tracked
@@ -27,7 +26,6 @@ Funktionen
 Preise
 Herunterladen
 Jetzt im App Store und bei Google Play
-Der Ernährungstracker, der *weiß, wo du lebst*
 Boden, Leitungswasser und Sonnenlicht verändern, was dein Essen dir wirklich liefert. Micro Macro zählt alles mit: Kalorien, Makros und über 40 Nährstoffe.
 Kostenlos testen · Jederzeit kündbar
 Nährstoffe im Blick
@@ -51,7 +49,6 @@ Fonctionnalités
 Tarifs
 Télécharger
 Disponible sur l'App Store et Google Play
-Le suivi nutritionnel qui *sait où vous vivez*
 Le sol, l'eau du robinet et le soleil changent ce que votre alimentation vous apporte vraiment. Micro Macro compte tout : calories, macros et plus de 40 nutriments.
 Essai gratuit · Résiliable à tout moment
 nutriments suivis
@@ -75,7 +72,6 @@ Funciones
 Precios
 Descargar
 Ya en el App Store y en Google Play
-El control de nutrición que *sabe dónde vives*
 El suelo, el agua del grifo y el sol cambian lo que de verdad te aporta la comida. Micro Macro lo cuenta todo: calorías, macros y más de 40 nutrientes.
 Prueba gratis · Cancela cuando quieras
 nutrientes registrados
@@ -99,7 +95,6 @@ Recursos
 Preços
 Baixar
 Já na App Store e no Google Play
-O app de nutrição que *sabe onde você mora*
 O solo, a água da torneira e o sol mudam o que a comida realmente oferece. O Micro Macro conta tudo: calorias, macros e mais de 40 nutrientes.
 Teste grátis · Cancele quando quiser
 nutrientes acompanhados
@@ -123,7 +118,6 @@ Funzioni
 Prezzi
 Scarica
 Ora su App Store e Google Play
-Il tracker nutrizionale che *sa dove vivi*
 Suolo, acqua del rubinetto e sole cambiano ciò che il cibo ti dà davvero. Micro Macro conta tutto: calorie, macro e oltre 40 nutrienti.
 Prova gratuita · Disdici quando vuoi
 nutrienti monitorati
@@ -147,7 +141,6 @@ Functies
 Prijzen
 Downloaden
 Nu in de App Store en op Google Play
-De voedingstracker die *weet waar je woont*
 Bodem, kraanwater en zonlicht veranderen wat je echt uit je eten haalt. Micro Macro telt alles mee: calorieën, macro's en meer dan 40 voedingsstoffen.
 Gratis proefperiode · Altijd opzegbaar
 voedingsstoffen in beeld
@@ -171,7 +164,6 @@ Funksjoner
 Priser
 Last ned
 Nå på App Store og Google Play
-Ernæringsappen som *vet hvor du bor*
 Jord, springvann og sollys endrer hva du egentlig får ut av maten. Micro Macro teller alt: kalorier, makroer og over 40 næringsstoffer.
 Gratis prøveperiode · Avslutt når som helst
 næringsstoffer
@@ -195,7 +187,6 @@ Ominaisuudet
 Hinnat
 Lataa
 Nyt App Storessa ja Google Playssa
-Ravintosovellus, joka *tietää missä asut*
 Maaperä, hanavesi ja auringonvalo vaikuttavat siihen, mitä ruoasta todella saat. Micro Macro laskee kaiken: kalorit, makrot ja yli 40 ravintoainetta.
 Ilmainen kokeilu · Peru milloin vain
 seurattua ravintoainetta
@@ -219,7 +210,6 @@ Funkcje
 Cennik
 Pobierz
 Już w App Store i Google Play
-Dziennik żywieniowy, który *wie, gdzie mieszkasz*
 Gleba, woda z kranu i słońce zmieniają to, co naprawdę dostajesz z jedzenia. Micro Macro liczy wszystko: kalorie, makro i ponad 40 składników odżywczych.
 Darmowy okres próbny · Anuluj w każdej chwili
 składników odżywczych
@@ -243,7 +233,6 @@ Funkce
 Ceny
 Stáhnout
 Nyní v App Storu a na Google Play
-Sledování výživy, které *ví, kde žiješ*
 Půda, voda z kohoutku a slunce mění to, co z jídla opravdu získáš. Micro Macro počítá všechno: kalorie, makra a přes 40 živin.
 Zkušební verze zdarma · Zrušíš kdykoli
 sledovaných živin
@@ -267,7 +256,6 @@ Funkcie
 Ceny
 Stiahnuť
 Už v App Store a na Google Play
-Sledovanie výživy, ktoré *vie, kde žiješ*
 Pôda, voda z vodovodu a slnko menia to, čo z jedla naozaj získaš. Micro Macro počíta všetko: kalórie, makrá a viac ako 40 živín.
 Bezplatná skúšobná verzia · Zrušíš kedykoľvek
 sledovaných živín
@@ -291,7 +279,6 @@ Funkciók
 Árak
 Letöltés
 Már az App Store-ban és a Google Playen
-A táplálkozáskövető, amely *tudja, hol élsz*
 A talaj, a csapvíz és a napfény befolyásolja, mit kapsz valójában az ételből. A Micro Macro mindent számol: kalóriát, makrókat és több mint 40 tápanyagot.
 Ingyenes próba · Bármikor lemondható
 követett tápanyag
@@ -315,7 +302,6 @@ Funkcije
 Cene
 Preuzmi
 Sada u App Store-u i na Google Play-u
-Praćenje ishrane koje *zna gde živiš*
 Zemljište, voda iz slavine i sunce menjaju ono što zaista dobijaš iz hrane. Micro Macro računa sve: kalorije, makro i preko 40 nutrijenata.
 Besplatna proba · Otkaži kad god želiš
 praćenih nutrijenata
@@ -339,7 +325,6 @@ Pravni tekstovi su na engleskom.
 Цены
 Скачать
 Уже в App Store и Google Play
-Дневник питания, который *знает, где вы живёте*
 Почва, водопроводная вода и солнце меняют то, что вы на самом деле получаете из еды. Micro Macro учитывает всё: калории, макронутриенты и более 40 нутриентов.
 Бесплатный пробный период · Отмена в любой момент
 нутриентов
@@ -363,7 +348,6 @@ Pravni tekstovi su na engleskom.
 Fiyatlar
 İndir
 App Store ve Google Play'de
-*Nerede yaşadığını bilen* beslenme takipçisi
 Toprak, musluk suyu ve güneş, yediklerinden gerçekte ne aldığını değiştirir. Micro Macro hepsini hesaplar: kalori, makrolar ve 40'tan fazla besin öğesi.
 Ücretsiz deneme · İstediğin zaman iptal et
 takip edilen besin öğesi
@@ -387,7 +371,6 @@ Fitur
 Harga
 Unduh
 Kini di App Store dan Google Play
-Pelacak nutrisi yang *tahu tempat tinggalmu*
 Tanah, air keran, dan sinar matahari mengubah apa yang benar-benar kamu dapat dari makanan. Micro Macro menghitung semuanya: kalori, makro, dan lebih dari 40 nutrisi.
 Uji coba gratis · Batalkan kapan saja
 nutrisi yang dilacak
@@ -411,7 +394,6 @@ Ciri
 Harga
 Muat turun
 Kini di App Store dan Google Play
-Penjejak nutrisi yang *tahu di mana anda tinggal*
 Tanah, air paip dan cahaya matahari mengubah apa yang anda benar-benar peroleh daripada makanan. Micro Macro mengira semuanya: kalori, makro dan lebih 40 nutrien.
 Percubaan percuma · Batal bila-bila masa
 nutrien dijejaki
@@ -435,7 +417,6 @@ Tính năng
 Giá
 Tải xuống
 Đã có trên App Store và Google Play
-Ứng dụng dinh dưỡng *biết bạn sống ở đâu*
 Đất, nước máy và ánh nắng làm thay đổi những gì bạn thực sự nhận được từ thức ăn. Micro Macro tính tất cả: calo, macro và hơn 40 dưỡng chất.
 Dùng thử miễn phí · Hủy bất cứ lúc nào
 dưỡng chất được theo dõi
@@ -459,7 +440,6 @@ Các văn bản pháp lý bằng tiếng Anh.
 ราคา
 ดาวน์โหลด
 พร้อมแล้วบน App Store และ Google Play
-แอปโภชนาการที่ *รู้ว่าคุณอยู่ที่ไหน*
 ดิน น้ำประปา และแสงแดดเปลี่ยนสิ่งที่คุณได้รับจริงจากอาหาร Micro Macro นับให้ครบ ทั้งแคลอรี มาโคร และสารอาหารกว่า 40 ชนิด
 ทดลองใช้ฟรี · ยกเลิกได้ทุกเมื่อ
 สารอาหารที่ติดตาม
@@ -483,7 +463,6 @@ Các văn bản pháp lý bằng tiếng Anh.
 कीमतें
 डाउनलोड करें
 अब App Store और Google Play पर
-ऐसा न्यूट्रिशन ट्रैकर जो *जानता है कि आप कहाँ रहते हैं*
 मिट्टी, नल का पानी और धूप तय करते हैं कि खाने से आपको असल में क्या मिलता है। Micro Macro सब गिनता है: कैलोरी, मैक्रो और 40 से ज़्यादा पोषक तत्व।
 मुफ़्त ट्रायल · कभी भी रद्द करें
 पोषक तत्व ट्रैक
@@ -507,7 +486,6 @@ Micro Macro डाउनलोड करें और आज ही मुफ़
 料金
 ダウンロード
 App StoreとGoogle Playで配信中
-*住む場所まで考える*栄養管理アプリ
 土壌、水道水、日光によって、食事から実際にとれる栄養は変わります。Micro Macroはカロリー、マクロ、40種類以上の栄養素をまとめて計算します。
 無料トライアル · いつでも解約可能
 種類の栄養素を記録
@@ -531,7 +509,6 @@ Micro Macroをダウンロードして、今日から無料トライアルを始
 요금
 다운로드
 App Store와 Google Play에서 만나보세요
-*사는 곳까지 아는* 영양 관리 앱
 토양, 수돗물, 햇빛에 따라 음식에서 실제로 얻는 영양이 달라집니다. Micro Macro는 칼로리, 매크로, 40가지가 넘는 영양소를 모두 계산합니다.
 무료 체험 · 언제든지 해지
 가지 영양소 기록
@@ -555,7 +532,6 @@ Micro Macro를 다운로드하고 오늘 무료 체험을 시작하세요.
 价格
 下载
 现已登陆 App Store 和 Google Play
-*知道你住在哪里*的营养追踪应用
 土壤、自来水和阳光会影响你从食物中真正获得的营养。Micro Macro 全部计算在内：热量、宏量营养素和 40 多种营养素。
 免费试用 · 随时取消
 种营养素
@@ -579,7 +555,6 @@ Micro Macro를 다운로드하고 오늘 무료 체험을 시작하세요.
 الأسعار
 تنزيل
 متاح الآن على App Store وGoogle Play
-متتبّع التغذية الذي *يعرف أين تعيش*
 التربة ومياه الصنبور وضوء الشمس تغيّر ما تحصل عليه فعلًا من طعامك. يحسب Micro Macro كل ذلك: السعرات والماكروز وأكثر من 40 عنصرًا غذائيًا.
 تجربة مجانية · إلغاء في أي وقت
 عنصرًا غذائيًا
@@ -603,7 +578,6 @@ Micro Macro를 다운로드하고 오늘 무료 체험을 시작하세요.
 قیمت‌ها
 دانلود
 اکنون در App Store و Google Play
-برنامه تغذیه‌ای که *می‌داند کجا زندگی می‌کنی*
 خاک، آب لوله‌کشی و نور خورشید روی آنچه واقعاً از غذا می‌گیری اثر دارند. Micro Macro همه را حساب می‌کند: کالری، درشت‌مغذی‌ها و بیش از ۴۰ ماده مغذی.
 دوره آزمایشی رایگان · لغو در هر زمان
 ماده مغذی

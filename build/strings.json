@@ -1,6 +1,7 @@
 {
  "en": {
   "title": "Micro Macro AI Calorie Counter",
+  "head": "Go beyond *calories*",
   "short": "AI calorie counter. Track macros, vitamins and minerals. Snap a photo to log.",
   "sections": [
    [
@@ -60,6 +61,7 @@
  },
  "id": {
   "title": "Micro Macro Hitung Kalori AI",
+  "head": "Lebih dari sekadar *kalori*",
   "short": "Penghitung kalori AI: pantau makro, vitamin, dan mineral. Cukup satu foto.",
   "sections": [
    [
@@ -119,6 +121,7 @@
  },
  "ms": {
   "title": "Micro Macro Kira Kalori AI",
+  "head": "Lebih daripada *kalori*",
   "short": "Pengira kalori AI: jejak makro, vitamin dan mineral. Hanya perlu satu foto.",
   "sections": [
    [
@@ -178,6 +181,7 @@
  },
  "vi": {
   "title": "Micro Macro Đếm Calo AI",
+  "head": "Không chỉ là *calo*",
   "short": "Đếm calo bằng AI: theo dõi macro, vitamin, khoáng chất. Chỉ cần chụp ảnh.",
   "sections": [
    [
@@ -237,6 +241,7 @@
  },
  "th": {
   "title": "Micro Macro นับแคลอรี AI",
+  "head": "มากกว่าแค่ *แคลอรี*",
   "short": "นับแคลอรีด้วย AI ติดตามมาโคร วิตามิน และแร่ธาตุ แค่ถ่ายรูปอาหาร",
   "sections": [
    [
@@ -296,6 +301,7 @@
  },
  "hi": {
   "title": "Micro Macro AI कैलोरी काउंटर",
+  "head": "सिर्फ़ *कैलोरी* नहीं",
   "short": "AI कैलोरी काउंटर: मैक्रो, विटामिन और मिनरल ट्रैक करें. बस एक फ़ोटो लें.",
   "sections": [
    [
@@ -355,6 +361,7 @@
  },
  "ja": {
   "title": "Micro Macro AIカロリー計算",
+  "head": "カロリーの*その先*へ",
   "short": "写真を撮るだけのAIカロリー計算。PFC、ビタミン、ミネラルまでまとめて記録。",
   "sections": [
    [
@@ -414,6 +421,7 @@
  },
  "ko": {
   "title": "Micro Macro AI 칼로리 계산기",
+  "head": "*칼로리* 그 이상",
   "short": "사진 한 장이면 되는 AI 칼로리 계산기. 탄단지, 비타민, 미네랄까지 기록하세요.",
   "sections": [
    [
@@ -473,6 +481,7 @@
  },
  "zh": {
   "title": "Micro Macro AI卡路里计算器",
+  "head": "不止于*卡路里*",
   "short": "AI卡路里计算器：拍照即可记录热量、三大营养素、维生素和矿物质。",
   "sections": [
    [
@@ -532,6 +541,7 @@
  },
  "ar": {
   "title": "Micro Macro حاسبة سعرات AI",
+  "head": "أكثر من مجرد *سعرات*",
   "short": "حاسبة سعرات بالذكاء الاصطناعي: ماكروز وفيتامينات ومعادن. صورة واحدة تكفي.",
   "sections": [
    [
@@ -591,6 +601,7 @@
  },
  "fa": {
   "title": "Micro Macro کالری‌شمار هوشمند",
+  "head": "فراتر از *کالری*",
   "short": "کالری‌شمار هوش مصنوعی: درشت‌مغذی‌ها، ویتامین‌ها و مواد معدنی. فقط یک عکس.",
   "sections": [
    [
@@ -650,6 +661,7 @@
  },
  "pl": {
   "title": "Micro Macro Licznik Kalorii AI",
+  "head": "Więcej niż *kalorie*",
   "short": "Licznik kalorii AI: makro, witaminy i minerały. Wystarczy zdjęcie posiłku.",
   "sections": [
    [
@@ -709,6 +721,7 @@
  },
  "cs": {
   "title": "Micro Macro AI Počítadlo kcal",
+  "head": "Víc než jen *kalorie*",
   "short": "AI počítadlo kalorií: sleduj makra, vitamíny a minerály. Stačí fotka jídla.",
   "sections": [
    [
@@ -768,6 +781,7 @@
  },
  "sk": {
   "title": "Micro Macro AI Počítadlo kcal",
+  "head": "Viac než len *kalórie*",
   "short": "AI počítadlo kalórií: sleduj makrá, vitamíny a minerály. Stačí fotka jedla.",
   "sections": [
    [
@@ -827,6 +841,7 @@
  },
  "hu": {
   "title": "Micro Macro Kalóriaszámláló AI",
+  "head": "Több, mint *kalória*",
   "short": "AI kalóriaszámláló: makrók, vitaminok, ásványi anyagok. Elég egy fotó.",
   "sections": [
    [
@@ -886,6 +901,7 @@
  },
  "sr": {
   "title": "Micro Macro AI Brojač Kalorija",
+  "head": "Više od *kalorija*",
   "short": "AI brojač kalorija: prati makroe, vitamine i minerale. Dovoljna je fotografija.",
   "sections": [
    [
@@ -945,6 +961,7 @@
  },
  "ru": {
   "title": "Micro Macro Счётчик калорий ИИ",
+  "head": "Больше, чем *калории*",
   "short": "Счётчик калорий с ИИ: БЖУ, витамины и минералы. Достаточно фото.",
   "sections": [
    [
@@ -1004,6 +1021,7 @@
  },
  "tr": {
   "title": "Micro Macro AI Kalori Sayacı",
+  "head": "Kaloriden *fazlası*",
   "short": "Yapay zekâlı kalori sayacı: makro, vitamin ve mineraller. Bir fotoğraf yeter.",
   "sections": [
    [
@@ -1063,6 +1081,7 @@
  },
  "de": {
   "title": "Micro Macro KI Kalorienzähler",
+  "head": "Mehr als nur *Kalorien*",
   "short": "KI-Kalorienzähler: Makros, Vitamine & Mineralstoffe tracken. Foto statt Tippen.",
   "sections": [
    [
@@ -1122,6 +1141,7 @@
  },
  "fr": {
   "title": "Micro Macro Compteur Calories",
+  "head": "Au-delà des *calories*",
   "short": "Compteur de calories IA : macros, vitamines et minéraux. Une photo suffit.",
   "sections": [
    [
@@ -1181,6 +1201,7 @@
  },
  "es": {
   "title": "Micro Macro Contador Calorías",
+  "head": "Más allá de las *calorías*",
   "short": "Contador de calorías con IA: macros, vitaminas y minerales. Basta una foto.",
   "sections": [
    [
@@ -1240,6 +1261,7 @@
  },
  "pt": {
   "title": "Micro Macro Contador Calorias",
+  "head": "Muito além das *calorias*",
   "short": "Contador de calorias com IA: macros, vitaminas e minerais. É só tirar uma foto.",
   "sections": [
    [
@@ -1299,6 +1321,7 @@
  },
  "it": {
   "title": "Micro Macro Conta Calorie IA",
+  "head": "Oltre le *calorie*",
   "short": "Conta calorie con IA: macro, vitamine e minerali. Basta una foto del piatto.",
   "sections": [
    [
@@ -1358,6 +1381,7 @@
  },
  "nl": {
   "title": "Micro Macro AI Calorieënteller",
+  "head": "Verder dan *calorieën*",
   "short": "AI-calorieënteller: volg macro's, vitamines en mineralen. Een foto is genoeg.",
   "sections": [
    [
@@ -1417,6 +1441,7 @@
  },
  "nb": {
   "title": "Micro Macro KI Kaloriteller",
+  "head": "Mer enn bare *kalorier*",
   "short": "KI-kaloriteller: følg makroer, vitaminer og mineraler. Et bilde er nok.",
   "sections": [
    [
@@ -1476,6 +1501,7 @@
  },
  "fi": {
   "title": "Micro Macro Kalorilaskuri AI",
+  "head": "Enemmän kuin *kalorit*",
   "short": "Tekoälyn kalorilaskuri: seuraa makroja, vitamiineja ja kivennäisaineita.",
   "sections": [
    [

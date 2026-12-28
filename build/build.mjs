@@ -1,6 +1,6 @@
 // Writes index.html (English), <lang>/index.html (25 languages) and sitemap.xml.
 //   node build/build.mjs
-// Texts: texts.txt (23 lines per language) and strings.json (import.mjs). Legal texts exist in English only.
+// Texts: texts.txt (22 lines per language) and strings.json (import.mjs). Legal texts exist in English only.
 import {existsSync, mkdirSync, readFileSync, writeFileSync} from 'node:fs';
 const read = f => readFileSync(new URL(f, import.meta.url), 'utf8').replaceAll('\r', '');
 const SITE = 'https://micromacronutrilabs.com', APPLE = 'https://apps.apple.com/app/id6762547442';
@@ -9,7 +9,7 @@ const NAMES = {en: 'English', de: 'Deutsch', fr: 'Français', es: 'Español', pt
     pl: 'Polski', cs: 'Čeština', sk: 'Slovenčina', hu: 'Magyar', sr: 'Srpski', ru: 'Русский', tr: 'Türkçe', id: 'Bahasa Indonesia', ms: 'Bahasa Melayu',
     vi: 'Tiếng Việt', th: 'ไทย', hi: 'हिन्दी', ja: '日本語', ko: '한국어', zh: '中文', ar: 'العربية', fa: 'فارسی'};
 const HREF = {pt: 'pt-BR', sr: 'sr-Latn', zh: 'zh-Hans'};
-const K = 'features pricing download badge h1 lead note stat1 stat2 stat3 stat4 eyebrow diffTitle diffSub restTitle priceTitle priceSub includes fine ctaTitle ctaSub contact legalNote'.split(' ');
+const K = 'features pricing download badge lead note stat1 stat2 stat3 stat4 eyebrow diffTitle diffSub restTitle priceTitle priceSub includes fine ctaTitle ctaSub contact legalNote'.split(' ');
 const S = JSON.parse(read('strings.json')), T = {};
 for (const b of read('texts.txt').split(/^=== /m).slice(1)) {
     const [lang, ...l] = b.trim().split('\n');
@@ -52,7 +52,7 @@ function page(lang) {
     const card = (ico, i) => `<div class="card"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${ICONS[ico]}</svg></div><h3>${esc(s.sections[i][0])}</h3><p>${esc(s.sections[i][1])}</p></div>`;
     const price = n => esc(a.perMonth.replace('{price}', '\u0001')).replace('\u0001', `<b>${eur(n)}</b>`);
     const save = p => `<span class="save">${esc(a.save.replace('{percent}', num(p)))}</span>`;
-    const h1 = t.h1.replace(/\*(.+?)\*/, '<em>$1</em>'), plain = T[lang].h1.replaceAll('*', '');
+    const h1 = esc(s.head).replace(/\*(.+?)\*/, '<em>$1</em>'), plain = s.head.replaceAll('*', '');
     const title = `${s.title} – ${plain}`, url = SITE + path(lang);
     const ld = {'@context': 'https://schema.org', '@type': 'MobileApplication', name: s.title, alternateName: 'Micro Macro Tracker', operatingSystem: 'Android, iOS',
         applicationCategory: 'HealthApplication', inLanguage: code, url, downloadUrl: [PLAY, APPLE], image: `${SITE}/icon.png`, description: T[lang].lead,
@@ -125,7 +125,7 @@ ${langs.map(l => `  <link rel="alternate" hreflang="${HREF[l] ?? l}" href="${SIT
     </div>
     <div class="hero-shots" aria-hidden="true">
       ${shot(4, '', false)}
-      ${shot(1, '', false)}
+      ${shot(2, '', false)}
     </div>
   </div>
   <div class="wrap">

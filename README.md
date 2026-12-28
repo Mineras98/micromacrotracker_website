@@ -7,6 +7,6 @@
 3. `node build/build.mjs`: pages, `site.css` and `sitemap.xml`
 4. `npx wrangler deploy`
 
-- `build/texts.txt`: 23 lines per language, in the order listed in `build.mjs`
+- `build/texts.txt`: 22 lines per language, in the order listed in `build.mjs`
 - `build/legal.html`: privacy policy, terms and Impressum, in English on the main page only
 - `build/site.css`: the styles; `site.js` in the root is not generated
