@@ -10,3 +10,6 @@
 - `build/texts.txt`: 22 lines per language, in the order listed in `build.mjs`
 - `build/legal.html`: privacy policy, terms and Impressum, in English on the main page only
 - `build/site.css`: the styles; `site.js` in the root is not generated
+
+Prices: `prices.js` holds every country's store prices, written by `node tools/pricing/website.mjs` in the app repo. `worker.js` answers `/prices` with
+those of the visitor's country and `site.js` works out the monthly price and savings. Check another country with `/?country=IN#pricing`.

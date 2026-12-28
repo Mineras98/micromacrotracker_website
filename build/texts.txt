@@ -16,7 +16,7 @@ Fast to log, built around you
 Try it free, then pick a plan
 Cancel before the trial ends and you pay nothing. We'll remind you in time.
 Every plan includes everything.
-Prices in euros; they can differ by country. Billed through Google Play or the App Store.
+Prices depend on your country and store. Billed through Google Play or the App Store.
 Know what your body is really getting
 Download Micro Macro and start your free trial today.
 Contact
@@ -39,7 +39,7 @@ Schnell erfasst, auf dich abgestimmt
 Erst kostenlos testen, dann entscheiden
 Kündigst du vor Ende der Testphase, zahlst du nichts. Wir erinnern dich rechtzeitig.
 Jedes Abo enthält alle Funktionen.
-Preise in Euro, je nach Land abweichend. Abrechnung über Google Play oder den App Store.
+Die Preise hängen von Land und Store ab. Abrechnung über Google Play oder den App Store.
 Wisse, was dein Körper wirklich bekommt
 Lade Micro Macro herunter und starte noch heute deine kostenlose Testphase.
 Kontakt
@@ -62,7 +62,7 @@ Rapide à noter, conçu pour vous
 Essayez gratuitement, puis choisissez
 Annulez avant la fin de l'essai et vous ne payez rien. Nous vous le rappelons à temps.
 Chaque formule comprend toutes les fonctionnalités.
-Prix en euros, variables selon le pays. Facturation par Google Play ou l'App Store.
+Les prix dépendent du pays et de la boutique. Facturation par Google Play ou l'App Store.
 Sachez ce que votre corps reçoit vraiment
 Téléchargez Micro Macro et commencez votre essai gratuit dès aujourd'hui.
 Contact
@@ -85,7 +85,7 @@ Registro rápido, hecho a tu medida
 Pruébalo gratis y luego elige un plan
 Si cancelas antes de que acabe la prueba, no pagas nada. Te avisamos a tiempo.
 Todos los planes lo incluyen todo.
-Precios en euros; pueden variar según el país. Cobro a través de Google Play o el App Store.
+Los precios dependen del país y de la tienda. Cobro a través de Google Play o el App Store.
 Descubre lo que tu cuerpo recibe de verdad
 Descarga Micro Macro y empieza hoy tu prueba gratis.
 Contacto
@@ -108,7 +108,7 @@ Registro rápido, feito para você
 Teste grátis, depois escolha um plano
 Cancele antes do fim do teste e não pague nada. Avisamos você a tempo.
 Todos os planos incluem tudo.
-Preços em euros; podem variar conforme o país. Cobrança pelo Google Play ou pela App Store.
+Os preços dependem do país e da loja. Cobrança pelo Google Play ou pela App Store.
 Saiba o que seu corpo realmente recebe
 Baixe o Micro Macro e comece hoje seu teste grátis.
 Contato
@@ -131,7 +131,7 @@ Veloce da registrare, fatto per te
 Provalo gratis, poi scegli un piano
 Se disdici prima della fine della prova non paghi nulla. Te lo ricordiamo in tempo.
 Ogni piano include tutto.
-Prezzi in euro, possono variare in base al Paese. Pagamento tramite Google Play o App Store.
+I prezzi dipendono dal Paese e dallo store. Pagamento tramite Google Play o App Store.
 Scopri cosa riceve davvero il tuo corpo
 Scarica Micro Macro e inizia oggi la tua prova gratuita.
 Contatti
@@ -154,7 +154,7 @@ Snel geregistreerd, afgestemd op jou
 Probeer gratis, kies daarna een abonnement
 Zeg je op voor het einde van de proefperiode, dan betaal je niets. We herinneren je er op tijd aan.
 Elk abonnement bevat alles.
-Prijzen in euro; ze kunnen per land verschillen. Betaling via Google Play of de App Store.
+De prijzen hangen af van je land en de store. Betaling via Google Play of de App Store.
 Weet wat je lichaam echt binnenkrijgt
 Download Micro Macro en begin vandaag met je gratis proefperiode.
 Contact
@@ -177,7 +177,7 @@ Raskt å loggføre, tilpasset deg
 Prøv gratis, velg abonnement etterpå
 Avslutter du før prøveperioden er over, betaler du ingenting. Vi minner deg på det i tide.
 Alle abonnementer inneholder alt.
-Priser i euro; de kan variere fra land til land. Betaling via Google Play eller App Store.
+Prisene avhenger av land og butikk. Betaling via Google Play eller App Store.
 Vit hva kroppen din egentlig får
 Last ned Micro Macro og start den gratis prøveperioden i dag.
 Kontakt
@@ -200,7 +200,7 @@ Nopea kirjata, tehty sinulle
 Kokeile ilmaiseksi, valitse sitten tilaus
 Jos perut ennen kokeilun päättymistä, et maksa mitään. Muistutamme sinua ajoissa.
 Jokainen tilaus sisältää kaiken.
-Hinnat euroina; ne voivat vaihdella maittain. Laskutus Google Playn tai App Storen kautta.
+Hinnat riippuvat maasta ja kaupasta. Laskutus Google Playn tai App Storen kautta.
 Tiedä, mitä kehosi todella saa
 Lataa Micro Macro ja aloita ilmainen kokeilu tänään.
 Yhteystiedot
@@ -223,7 +223,7 @@ Szybki zapis, dopasowany do ciebie
 Wypróbuj za darmo, potem wybierz plan
 Jeśli anulujesz przed końcem okresu próbnego, nic nie płacisz. Przypomnimy ci na czas.
 Każdy plan zawiera wszystko.
-Ceny w euro; mogą się różnić w zależności od kraju. Płatność przez Google Play lub App Store.
+Ceny zależą od kraju i sklepu. Płatność przez Google Play lub App Store.
 Sprawdź, co naprawdę dostaje twoje ciało
 Pobierz Micro Macro i zacznij darmowy okres próbny już dziś.
 Kontakt
@@ -246,7 +246,7 @@ Rychlý zápis, na míru tobě
 Vyzkoušej zdarma, pak si vyber plán
 Když zrušíš před koncem zkušební doby, nic neplatíš. Včas ti to připomeneme.
 Každý plán obsahuje všechno.
-Ceny v eurech; mohou se lišit podle země. Platba přes Google Play nebo App Store.
+Ceny závisí na zemi a obchodu. Platba přes Google Play nebo App Store.
 Zjisti, co tvoje tělo opravdu dostává
 Stáhni si Micro Macro a začni ještě dnes zkušební verzi zdarma.
 Kontakt
@@ -269,7 +269,7 @@ Rýchly zápis, na mieru tebe
 Vyskúšaj zadarmo, potom si vyber plán
 Ak zrušíš pred koncom skúšobnej doby, nič neplatíš. Včas ti to pripomenieme.
 Každý plán obsahuje všetko.
-Ceny v eurách; môžu sa líšiť podľa krajiny. Platba cez Google Play alebo App Store.
+Ceny závisia od krajiny a obchodu. Platba cez Google Play alebo App Store.
 Zisti, čo tvoje telo naozaj dostáva
 Stiahni si Micro Macro a začni ešte dnes bezplatnú skúšobnú verziu.
 Kontakt
@@ -292,7 +292,7 @@ Gyors naplózás, rád szabva
 Próbáld ki ingyen, aztán válassz csomagot
 Ha a próbaidő vége előtt lemondod, nem fizetsz semmit. Időben emlékeztetünk.
 Minden csomag mindent tartalmaz.
-Az árak euróban értendők, és országonként eltérhetnek. Fizetés a Google Playen vagy az App Store-on keresztül.
+Az árak az országtól és az áruháztól függenek. Fizetés a Google Playen vagy az App Store-on keresztül.
 Tudd meg, mit kap valójában a tested
 Töltsd le a Micro Macrót, és kezdd el még ma az ingyenes próbát.
 Kapcsolat
@@ -315,7 +315,7 @@ Brz unos, po tvojoj meri
 Probaj besplatno, pa izaberi plan
 Ako otkažeš pre kraja probe, ne plaćaš ništa. Podsetićemo te na vreme.
 Svaki plan sadrži sve.
-Cene su u evrima i mogu se razlikovati po zemlji. Naplata preko Google Play-a ili App Store-a.
+Cene zavise od zemlje i prodavnice. Naplata preko Google Play-a ili App Store-a.
 Saznaj šta tvoje telo zaista dobija
 Preuzmi Micro Macro i započni besplatnu probu već danas.
 Kontakt
@@ -338,7 +338,7 @@ Pravni tekstovi su na engleskom.
 Попробуйте бесплатно, затем выберите план
 Отмените до конца пробного периода и ничего не заплатите. Мы вовремя напомним.
 Каждый план включает всё.
-Цены в евро; в разных странах могут отличаться. Оплата через Google Play или App Store.
+Цены зависят от страны и магазина. Оплата через Google Play или App Store.
 Узнайте, что на самом деле получает ваш организм
 Скачайте Micro Macro и начните бесплатный пробный период сегодня.
 Контакты
@@ -361,7 +361,7 @@ Hızlı kayıt, sana göre
 Ücretsiz dene, sonra planını seç
 Deneme bitmeden iptal edersen hiçbir şey ödemezsin. Zamanında hatırlatırız.
 Her plan her şeyi içerir.
-Fiyatlar euro cinsindendir ve ülkeye göre değişebilir. Ödeme Google Play veya App Store üzerinden yapılır.
+Fiyatlar ülkeye ve mağazaya göre değişir. Ödeme Google Play veya App Store üzerinden yapılır.
 Vücudunun gerçekte ne aldığını bil
 Micro Macro'yu indir ve ücretsiz denemeni bugün başlat.
 İletişim
@@ -384,7 +384,7 @@ Cepat dicatat, sesuai dirimu
 Coba gratis, lalu pilih paket
 Batalkan sebelum uji coba berakhir dan kamu tidak membayar apa pun. Kami akan mengingatkanmu tepat waktu.
 Semua paket mencakup semua fitur.
-Harga dalam euro dan dapat berbeda di tiap negara. Pembayaran melalui Google Play atau App Store.
+Harga bergantung pada negara dan toko. Pembayaran melalui Google Play atau App Store.
 Ketahui apa yang benar-benar didapat tubuhmu
 Unduh Micro Macro dan mulai uji coba gratismu hari ini.
 Kontak
@@ -407,7 +407,7 @@ Pantas direkod, dibina untuk anda
 Cuba percuma, kemudian pilih pelan
 Batalkan sebelum percubaan tamat dan anda tidak membayar apa-apa. Kami akan mengingatkan anda tepat pada masanya.
 Setiap pelan merangkumi semuanya.
-Harga dalam euro dan mungkin berbeza mengikut negara. Pembayaran melalui Google Play atau App Store.
+Harga bergantung pada negara dan gedung aplikasi. Pembayaran melalui Google Play atau App Store.
 Ketahui apa yang tubuh anda benar-benar peroleh
 Muat turun Micro Macro dan mulakan percubaan percuma anda hari ini.
 Hubungi
@@ -430,7 +430,7 @@ Ghi nhanh, dành riêng cho bạn
 Dùng thử miễn phí, rồi chọn gói
 Hủy trước khi hết thời gian dùng thử và bạn không phải trả gì. Chúng tôi sẽ nhắc bạn kịp thời.
 Mọi gói đều có đầy đủ tính năng.
-Giá tính bằng euro và có thể khác nhau tùy quốc gia. Thanh toán qua Google Play hoặc App Store.
+Giá tùy thuộc vào quốc gia và cửa hàng. Thanh toán qua Google Play hoặc App Store.
 Biết cơ thể bạn thực sự nhận được gì
 Tải Micro Macro và bắt đầu dùng thử miễn phí ngay hôm nay.
 Liên hệ
@@ -453,7 +453,7 @@ Các văn bản pháp lý bằng tiếng Anh.
 ลองใช้ฟรี แล้วค่อยเลือกแพ็กเกจ
 ยกเลิกก่อนหมดช่วงทดลอง คุณไม่ต้องจ่ายเลย เราจะเตือนคุณทันเวลา
 ทุกแพ็กเกจใช้ได้ทุกฟีเจอร์
-ราคาเป็นยูโรและอาจต่างกันในแต่ละประเทศ ชำระผ่าน Google Play หรือ App Store
+ราคาขึ้นอยู่กับประเทศและสโตร์ ชำระผ่าน Google Play หรือ App Store
 รู้ว่าร่างกายได้รับอะไรจริงๆ
 ดาวน์โหลด Micro Macro แล้วเริ่มทดลองใช้ฟรีวันนี้
 ติดต่อ
@@ -476,7 +476,7 @@ Các văn bản pháp lý bằng tiếng Anh.
 पहले मुफ़्त आज़माएँ, फिर प्लान चुनें
 ट्रायल खत्म होने से पहले रद्द करें तो कुछ नहीं देना होगा। हम समय पर याद दिला देंगे।
 हर प्लान में सब कुछ शामिल है।
-कीमतें यूरो में हैं और देश के अनुसार अलग हो सकती हैं। भुगतान Google Play या App Store से होता है।
+कीमतें देश और स्टोर पर निर्भर करती हैं। भुगतान Google Play या App Store से होता है।
 जानें कि आपके शरीर को असल में क्या मिल रहा है
 Micro Macro डाउनलोड करें और आज ही मुफ़्त ट्रायल शुरू करें।
 संपर्क
@@ -499,7 +499,7 @@ App StoreとGoogle Playで配信中
 まずは無料で、それからプランを選択
 トライアル終了前に解約すれば料金はかかりません。終了前にお知らせします。
 どのプランでも全機能を使えます。
-価格はユーロ表示で、国によって異なる場合があります。お支払いはGoogle PlayまたはApp Store経由です。
+価格は国とストアによって異なります。お支払いはGoogle PlayまたはApp Store経由です。
 体が本当に受け取っている栄養を知ろう
 Micro Macroをダウンロードして、今日から無料トライアルを始めましょう。
 お問い合わせ
@@ -522,7 +522,7 @@ App Store와 Google Play에서 만나보세요
 무료로 써 보고 요금제를 고르세요
 체험이 끝나기 전에 해지하면 요금이 없습니다. 끝나기 전에 미리 알려 드립니다.
 모든 요금제에 전체 기능이 포함됩니다.
-가격은 유로 기준이며 국가에 따라 다를 수 있습니다. 결제는 Google Play 또는 App Store에서 이루어집니다.
+가격은 국가와 스토어에 따라 다릅니다. 결제는 Google Play 또는 App Store에서 이루어집니다.
 내 몸이 실제로 얻는 것을 알아보세요
 Micro Macro를 다운로드하고 오늘 무료 체험을 시작하세요.
 문의
@@ -545,7 +545,7 @@ Micro Macro를 다운로드하고 오늘 무료 체험을 시작하세요.
 先免费试用，再选择方案
 试用结束前取消，无需付费。我们会及时提醒你。
 每个方案都包含全部功能。
-价格以欧元计，可能因国家而异。通过 Google Play 或 App Store 付款。
+价格因国家和商店而异。通过 Google Play 或 App Store 付款。
 了解身体真正获得了什么
 下载 Micro Macro，今天就开始免费试用。
 联系我们
@@ -568,7 +568,7 @@ Micro Macro를 다운로드하고 오늘 무료 체험을 시작하세요.
 جرّبه مجانًا ثم اختر خطة
 إذا ألغيت قبل انتهاء التجربة فلن تدفع شيئًا. سنذكّرك في الوقت المناسب.
 كل خطة تشمل كل المزايا.
-الأسعار باليورو وقد تختلف حسب البلد. الدفع عبر Google Play أو App Store.
+تختلف الأسعار حسب البلد والمتجر. الدفع عبر Google Play أو App Store.
 اعرف ما يحصل عليه جسمك فعلًا
 نزّل Micro Macro وابدأ تجربتك المجانية اليوم.
 اتصل بنا
@@ -591,7 +591,7 @@ Micro Macro를 다운로드하고 오늘 무료 체험을 시작하세요.
 اول رایگان امتحان کن، بعد طرح را انتخاب کن
 اگر پیش از پایان دوره آزمایشی لغو کنی، چیزی نمی‌پردازی. به‌موقع یادآوری می‌کنیم.
 همه طرح‌ها شامل همه امکانات هستند.
-قیمت‌ها به یورو است و ممکن است در کشورهای مختلف فرق کند. پرداخت از طریق Google Play یا App Store.
+قیمت‌ها به کشور و فروشگاه بستگی دارد. پرداخت از طریق Google Play یا App Store.
 بدان بدنت واقعاً چه دریافت می‌کند
 Micro Macro را دانلود کن و همین امروز دوره آزمایشی رایگان را شروع کن.
 تماس

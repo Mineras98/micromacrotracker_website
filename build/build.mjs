@@ -39,7 +39,6 @@ function page(lang) {
     const code = HREF[lang] ?? lang, en = lang === 'en', rtl = lang === 'ar' || lang === 'fa';
     const loc = lang === 'ar' ? 'ar-u-nu-latn' : code;
     const num = n => new Intl.NumberFormat(loc, {useGrouping: 'always'}).format(n);
-    const eur = n => new Intl.NumberFormat(loc, {style: 'currency', currency: 'EUR'}).format(n);
     const shot = (n, alt, lazy = true) => {
         const f = `/img/shots/${lang}/${n}.webp`;
         if (!existsSync(new URL(`..${f}`, import.meta.url))) throw new Error(`${f} missing`);
@@ -50,8 +49,6 @@ function page(lang) {
         <div class="row-shot">${shot(n, s.sections[i][0])}</div>
       </div>`).join('\n      ');
     const card = (ico, i) => `<div class="card"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${ICONS[ico]}</svg></div><h3>${esc(s.sections[i][0])}</h3><p>${esc(s.sections[i][1])}</p></div>`;
-    const price = n => esc(a.perMonth.replace('{price}', '\u0001')).replace('\u0001', `<b>${eur(n)}</b>`);
-    const save = p => `<span class="save">${esc(a.save.replace('{percent}', num(p)))}</span>`;
     const h1 = esc(s.head).replace(/\*(.+?)\*/, '<em>$1</em>'), plain = s.head.replaceAll('*', '');
     const title = `${s.title} – ${plain}`, url = SITE + path(lang);
     const ld = {'@context': 'https://schema.org', '@type': 'MobileApplication', name: s.title, alternateName: 'Micro Macro Tracker', operatingSystem: 'Android, iOS',
@@ -172,10 +169,11 @@ ${langs.map(l => `  <link rel="alternate" hreflang="${HREF[l] ?? l}" href="${SIT
       <h2>${t.priceTitle}</h2>
       <p class="sub">${t.priceSub}</p>
     </div>
-    <div class="plans">
-      <div class="plan"><div class="name">${esc(a.monthly)}</div><div class="price">${price(6.99)}</div></div>
-      <div class="plan"><div class="name">${esc(a.sixMonth)}</div><div class="price">${price(5)}</div><div class="per">${eur(29.99)}, ${esc(a.billedSix)}</div>${save(28)}</div>
-      <div class="plan featured"><span class="pop">${esc(a.best)}</span><div class="name">${esc(a.annual)}</div><div class="price">${price(3.33)}</div><div class="per">${eur(39.99)}, ${esc(a.billedAnnual)}</div>${save(52)}</div>
+    <div class="store-pick" id="store-pick" hidden><button type="button" data-store="apple">App Store</button><button type="button" data-store="google">Google Play</button></div>
+    <div class="plans" id="plans" data-texts="${esc(JSON.stringify({loc, perMonth: a.perMonth, save: a.save, sixMonth: a.billedSix, annual: a.billedAnnual}))}">
+      <div class="plan" data-plan="monthly"><div class="name">${esc(a.monthly)}</div><div class="price"></div><div class="per"></div></div>
+      <div class="plan" data-plan="sixMonth"><div class="name">${esc(a.sixMonth)}</div><div class="price"></div><div class="per"></div><span class="save" hidden></span></div>
+      <div class="plan featured" data-plan="annual"><span class="pop" hidden>${esc(a.best)}</span><div class="name">${esc(a.annual)}</div><div class="price"></div><div class="per"></div><span class="save" hidden></span></div>
     </div>
     <p class="fine">${t.includes} ${t.fine}</p>
   </div>
