@@ -7,6 +7,9 @@ export default {
         302
       );
     }
+    if (url.pathname === "/ios") {
+      return Response.redirect("https://apps.apple.com/app/id6762547442", 302);
+    }
     return env.ASSETS.fetch(request);
   },
 };

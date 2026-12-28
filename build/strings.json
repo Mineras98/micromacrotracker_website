@@ -1,0 +1,1536 @@
+{
+ "en": {
+  "title": "Micro Macro AI Calorie Counter",
+  "short": "AI calorie counter. Track macros, vitamins and minerals. Snap a photo to log.",
+  "sections": [
+   [
+    "AI PHOTO FOOD LOGGING",
+    "Snap. Log. Done. Take a photo of your meal and let AI identify ingredients and estimate their calories, macros, and nutrients. Review and adjust the results before adding them to your food diary."
+   ],
+   [
+    "TRACK 40+ NUTRIENTS",
+    "Go beyond traditional calorie counting. Track vitamins, minerals, amino acids, omega-3s, omega-6s, and more. Compare your daily intake with personalized nutrient targets and discover potential gaps in your diet."
+   ],
+   [
+    "NUTRITION BEYOND FOOD",
+    "Your nutrition comes from more than what you eat. Estimate vitamin D production from sunlight based on your location, skin type, and time outdoors. Include calcium, magnesium, and other minerals from your daily tap water."
+   ],
+   [
+    "NUTRITION PERSONALIZED TO YOUR REGION",
+    "Food composition varies around the world. Micro Macro accounts for regional differences in selected nutrients, food fortification, and drinking water to provide more personalized nutrition estimates."
+   ],
+   [
+    "FILL YOUR NUTRIENT GAPS",
+    "Discover foods rich in the vitamins and minerals you need. Explore detailed nutrient profiles and make more informed food choices."
+   ],
+   [
+    "UNDERSTAND NUTRIENT ABSORPTION",
+    "Explore estimated mineral absorption, antinutrients, amino acids, mineral ratios, and omega-3 to omega-6 balance. Understand not only what you eat, but how food composition may influence nutrient absorption."
+   ],
+   [
+    "PERSONALIZED MEAL PLANNING",
+    "Get a weekly meal plan built around your calorie, macro, and nutrient goals, and adjust it to the foods you like."
+   ],
+   [
+    "FOOD DATABASE",
+    "Search nearly 8,000 foods with USDA nutrition data. If a dish is missing, AI puts it together from its ingredients."
+   ],
+   [
+    "TRACK YOUR PROGRESS",
+    "See your calories, macros, vitamins, minerals, and weight in clear daily, weekly, and monthly views."
+   ],
+   [
+    "BACKUP & SYNC",
+    "Sign in with Google or Apple to back up your data and sync your food diary across devices."
+   ]
+  ],
+  "app": {
+   "monthly": "Monthly",
+   "sixMonth": "6 Months",
+   "annual": "Annual",
+   "billedSix": "billed every 6 months",
+   "billedAnnual": "billed once a year",
+   "best": "BEST VALUE",
+   "save": "save {percent}%",
+   "perMonth": "{price} / month",
+   "terms": "Terms of Use",
+   "privacy": "Privacy Policy",
+   "del": "Delete account"
+  }
+ },
+ "id": {
+  "title": "Micro Macro Hitung Kalori AI",
+  "short": "Penghitung kalori AI: pantau makro, vitamin, dan mineral. Cukup satu foto.",
+  "sections": [
+   [
+    "CATAT DENGAN FOTO",
+    "Foto makananmu: AI mengenali bahan dan memperkirakan kalori, makro, serta nutrisi. Periksa dan sesuaikan hasilnya sebelum masuk ke catatan harian."
+   ],
+   [
+    "LEBIH DARI 40 NUTRISI",
+    "Vitamin, mineral, asam amino, omega-3, dan omega-6: bandingkan asupanmu dengan target pribadi dan temukan kemungkinan kekurangan."
+   ],
+   [
+    "BUKAN HANYA DARI MAKANAN",
+    "Perkirakan vitamin D yang dibuat kulitmu dari sinar matahari berdasarkan lokasi, jenis kulit, dan waktu di luar ruangan. Kalsium, magnesium, dan mineral lain dari air keran juga dihitung."
+   ],
+   [
+    "DISESUAIKAN DENGAN WILAYAHMU",
+    "Kandungan makanan berbeda di setiap tempat. Micro Macro memperhitungkan perbedaan wilayah pada nutrisi tertentu, fortifikasi makanan, dan air minum."
+   ],
+   [
+    "PENUHI KEKURANGAN",
+    "Temukan makanan yang paling kaya vitamin dan mineral yang kamu butuhkan."
+   ],
+   [
+    "PAHAMI PENYERAPAN",
+    "Lihat perkiraan penyerapan mineral, antinutrien, asam amino, rasio mineral, serta keseimbangan omega-3 dan omega-6."
+   ],
+   [
+    "RENCANA MAKAN PRIBADI",
+    "Rencanakan minggumu sesuai target kalori, makro, dan nutrisi."
+   ],
+   [
+    "DATABASE MAKANAN",
+    "Hampir 8.000 makanan dengan data gizi USDA. Jika suatu hidangan tidak ada, AI menyusunnya dari bahan-bahannya."
+   ],
+   [
+    "TARGET DAN KEMAJUAN",
+    "Target berdasarkan usia, berat badan, aktivitas, dan tujuan. Pantau kalori, makro, nutrisi, dan berat badan lewat grafik yang jelas."
+   ],
+   [
+    "CADANGAN DAN SINKRONISASI",
+    "Masuk dengan Google atau Apple untuk mencadangkan catatanmu dan memakainya di beberapa perangkat."
+   ]
+  ],
+  "app": {
+   "monthly": "Bulanan",
+   "sixMonth": "6 bulan",
+   "annual": "Tahunan",
+   "billedSix": "ditagih setiap 6 bulan",
+   "billedAnnual": "ditagih setahun sekali",
+   "best": "PALING HEMAT",
+   "save": "hemat {percent}%",
+   "perMonth": "{price} / bulan",
+   "terms": "Ketentuan Penggunaan",
+   "privacy": "Kebijakan Privasi",
+   "del": "Hapus akun"
+  }
+ },
+ "ms": {
+  "title": "Micro Macro Kira Kalori AI",
+  "short": "Pengira kalori AI: jejak makro, vitamin dan mineral. Hanya perlu satu foto.",
+  "sections": [
+   [
+    "CATAT DENGAN FOTO",
+    "Ambil foto hidangan anda: AI mengenal pasti bahan dan menganggarkan kalori, makro serta nutrien. Semak dan betulkan hasilnya sebelum menambahkannya ke diari."
+   ],
+   [
+    "LEBIH 40 NUTRIEN",
+    "Vitamin, mineral, asid amino, omega-3 dan omega-6: bandingkan pengambilan anda dengan sasaran peribadi dan kesan kemungkinan kekurangan."
+   ],
+   [
+    "BUKAN HANYA MAKANAN",
+    "Anggarkan vitamin D yang dihasilkan kulit anda di bawah matahari berdasarkan lokasi, jenis kulit dan masa di luar. Kalsium, magnesium dan mineral lain daripada air paip turut dikira."
+   ],
+   [
+    "DISELARASKAN UNTUK WILAYAH ANDA",
+    "Kandungan makanan berbeza di seluruh dunia. Micro Macro mengambil kira perbezaan wilayah bagi nutrien tertentu, pengayaan makanan dan air minuman."
+   ],
+   [
+    "PENUHI KEKURANGAN",
+    "Cari makanan yang paling kaya dengan vitamin dan mineral yang anda perlukan."
+   ],
+   [
+    "FAHAMI PENYERAPAN",
+    "Lihat anggaran penyerapan mineral, antinutrien, asid amino, nisbah mineral serta keseimbangan omega-3 dan omega-6."
+   ],
+   [
+    "PELAN MAKAN PERIBADI",
+    "Rancang minggu anda mengikut sasaran kalori, makro dan nutrien."
+   ],
+   [
+    "PANGKALAN DATA MAKANAN",
+    "Hampir 8,000 makanan dengan data nutrisi USDA. Jika sesuatu hidangan tiada, AI menyusunnya daripada bahan-bahannya."
+   ],
+   [
+    "SASARAN DAN KEMAJUAN",
+    "Sasaran berdasarkan umur, berat, aktiviti dan matlamat. Jejaki kalori, makro, nutrien dan berat dalam graf yang jelas."
+   ],
+   [
+    "SANDARAN DAN PENYEGERAKAN",
+    "Log masuk dengan Google atau Apple untuk menyimpan diari dan menggunakannya pada beberapa peranti."
+   ]
+  ],
+  "app": {
+   "monthly": "Bulanan",
+   "sixMonth": "6 bulan",
+   "annual": "Tahunan",
+   "billedSix": "dibilkan setiap 6 bulan",
+   "billedAnnual": "dibilkan sekali setahun",
+   "best": "NILAI TERBAIK",
+   "save": "jimat {percent}%",
+   "perMonth": "{price} / bulan",
+   "terms": "Terma Penggunaan",
+   "privacy": "Dasar Privasi",
+   "del": "Padam akaun"
+  }
+ },
+ "vi": {
+  "title": "Micro Macro Đếm Calo AI",
+  "short": "Đếm calo bằng AI: theo dõi macro, vitamin, khoáng chất. Chỉ cần chụp ảnh.",
+  "sections": [
+   [
+    "GHI NHẬT KÝ BẰNG ẢNH",
+    "Chụp ảnh bữa ăn: AI nhận diện nguyên liệu và ước tính calo, macro cùng dưỡng chất. Bạn kiểm tra và chỉnh sửa kết quả trước khi thêm vào nhật ký."
+   ],
+   [
+    "HƠN 40 DƯỠNG CHẤT",
+    "Vitamin, khoáng chất, axit amin, omega-3 và omega-6: so sánh lượng nạp vào với mục tiêu cá nhân và phát hiện những chất có thể còn thiếu."
+   ],
+   [
+    "KHÔNG CHỈ TỪ THỨC ĂN",
+    "Ước tính lượng vitamin D da bạn tạo ra dưới nắng theo vị trí, loại da và thời gian ngoài trời. Canxi, magie và các khoáng chất khác trong nước máy cũng được tính."
+   ],
+   [
+    "ĐIỀU CHỈNH THEO KHU VỰC",
+    "Thực phẩm mỗi nơi mỗi khác. Micro Macro tính đến khác biệt theo khu vực ở một số dưỡng chất, thực phẩm tăng cường vi chất và nước uống."
+   ],
+   [
+    "BÙ ĐẮP PHẦN THIẾU",
+    "Tìm những thực phẩm giàu loại vitamin và khoáng chất bạn cần nhất."
+   ],
+   [
+    "HIỂU SỰ HẤP THU",
+    "Xem ước tính hấp thu khoáng chất, chất kháng dinh dưỡng, axit amin, tỷ lệ khoáng chất và cân bằng omega-3/omega-6."
+   ],
+   [
+    "THỰC ĐƠN CÁ NHÂN",
+    "Lên kế hoạch cả tuần theo mục tiêu calo, macro và dưỡng chất."
+   ],
+   [
+    "CƠ SỞ DỮ LIỆU THỰC PHẨM",
+    "Gần 8.000 thực phẩm với dữ liệu dinh dưỡng USDA. Nếu thiếu món nào, AI sẽ ghép món đó từ các nguyên liệu."
+   ],
+   [
+    "MỤC TIÊU VÀ TIẾN ĐỘ",
+    "Mục tiêu theo tuổi, cân nặng, mức vận động và mong muốn. Theo dõi calo, macro, dưỡng chất và cân nặng bằng biểu đồ rõ ràng."
+   ],
+   [
+    "SAO LƯU VÀ ĐỒNG BỘ",
+    "Đăng nhập bằng Google hoặc Apple để lưu nhật ký và dùng trên nhiều thiết bị."
+   ]
+  ],
+  "app": {
+   "monthly": "Hàng tháng",
+   "sixMonth": "6 tháng",
+   "annual": "Hàng năm",
+   "billedSix": "thanh toán mỗi 6 tháng",
+   "billedAnnual": "thanh toán mỗi năm",
+   "best": "GIÁ TRỊ NHẤT",
+   "save": "tiết kiệm {percent}%",
+   "perMonth": "{price} / tháng",
+   "terms": "Điều khoản sử dụng",
+   "privacy": "Chính sách quyền riêng tư",
+   "del": "Xóa tài khoản"
+  }
+ },
+ "th": {
+  "title": "Micro Macro นับแคลอรี AI",
+  "short": "นับแคลอรีด้วย AI ติดตามมาโคร วิตามิน และแร่ธาตุ แค่ถ่ายรูปอาหาร",
+  "sections": [
+   [
+    "บันทึกด้วยรูปถ่าย",
+    "ถ่ายรูปมื้ออาหาร แล้ว AI จะระบุส่วนผสมและประมาณแคลอรี มาโคร และสารอาหาร คุณตรวจและแก้ไขผลได้ก่อนเพิ่มลงในบันทึก"
+   ],
+   [
+    "สารอาหารมากกว่า 40 ชนิด",
+    "วิตามิน แร่ธาตุ กรดอะมิโน โอเมกา 3 และโอเมกา 6 เปรียบเทียบสิ่งที่ได้รับกับเป้าหมายส่วนตัวและดูว่าอาจขาดอะไร"
+   ],
+   [
+    "ไม่ใช่แค่จากอาหาร",
+    "ประมาณวิตามิน D ที่ผิวสร้างจากแสงแดดตามตำแหน่ง ประเภทผิว และเวลาที่อยู่กลางแจ้ง แคลเซียม แมกนีเซียม และแร่ธาตุอื่นจากน้ำประปาก็นับรวมด้วย"
+   ],
+   [
+    "ปรับตามภูมิภาคของคุณ",
+    "อาหารในแต่ละที่ไม่เหมือนกัน Micro Macro คำนึงถึงความแตกต่างของแต่ละภูมิภาคในสารอาหารบางชนิด การเสริมสารอาหาร และน้ำดื่ม"
+   ],
+   [
+    "เติมส่วนที่ขาด",
+    "ค้นหาอาหารที่มีวิตามินและแร่ธาตุที่คุณต้องการมากที่สุด"
+   ],
+   [
+    "เข้าใจการดูดซึม",
+    "ดูค่าประมาณการดูดซึมแร่ธาตุ สารต้านโภชนาการ กรดอะมิโน อัตราส่วนแร่ธาตุ และสมดุลโอเมกา 3 ต่อโอเมกา 6"
+   ],
+   [
+    "แผนมื้ออาหารส่วนตัว",
+    "วางแผนทั้งสัปดาห์ตามเป้าหมายแคลอรี มาโคร และสารอาหาร"
+   ],
+   [
+    "ฐานข้อมูลอาหาร",
+    "อาหารเกือบ 8,000 รายการพร้อมข้อมูลโภชนาการจาก USDA หากไม่มีเมนูที่ต้องการ AI จะประกอบให้จากส่วนผสม"
+   ],
+   [
+    "เป้าหมายและความคืบหน้า",
+    "เป้าหมายตามอายุ น้ำหนัก กิจกรรม และสิ่งที่คุณต้องการ ติดตามแคลอรี มาโคร สารอาหาร และน้ำหนักด้วยกราฟที่ดูง่าย"
+   ],
+   [
+    "สำรองข้อมูลและซิงค์",
+    "ลงชื่อเข้าใช้ด้วย Google หรือ Apple เพื่อเก็บบันทึกและใช้งานได้หลายอุปกรณ์"
+   ]
+  ],
+  "app": {
+   "monthly": "รายเดือน",
+   "sixMonth": "6 เดือน",
+   "annual": "รายปี",
+   "billedSix": "เรียกเก็บทุก 6 เดือน",
+   "billedAnnual": "เรียกเก็บปีละครั้ง",
+   "best": "คุ้มที่สุด",
+   "save": "ประหยัด {percent}%",
+   "perMonth": "{price} / เดือน",
+   "terms": "ข้อกำหนดการใช้งาน",
+   "privacy": "นโยบายความเป็นส่วนตัว",
+   "del": "ลบบัญชี"
+  }
+ },
+ "hi": {
+  "title": "Micro Macro AI कैलोरी काउंटर",
+  "short": "AI कैलोरी काउंटर: मैक्रो, विटामिन और मिनरल ट्रैक करें. बस एक फ़ोटो लें.",
+  "sections": [
+   [
+    "फ़ोटो से दर्ज करें",
+    "खाने की फ़ोटो लें: AI सामग्री पहचानता है और कैलोरी, मैक्रो व पोषक तत्वों का अनुमान देता है. डायरी में जोड़ने से पहले नतीजा जाँचें और सुधारें."
+   ],
+   [
+    "40 से ज़्यादा पोषक तत्व",
+    "विटामिन, मिनरल, अमीनो एसिड, ओमेगा-3 और ओमेगा-6: अपने सेवन की तुलना निजी लक्ष्यों से करें और संभावित कमियाँ जानें."
+   ],
+   [
+    "सिर्फ़ खाने से नहीं",
+    "अपनी जगह, त्वचा के प्रकार और बाहर बिताए समय के आधार पर धूप से बनने वाले विटामिन D का अनुमान लगाएँ. नल के पानी का कैल्शियम, मैग्नीशियम और दूसरे मिनरल भी गिने जाते हैं."
+   ],
+   [
+    "आपके क्षेत्र के अनुसार",
+    "हर जगह का खाना एक जैसा नहीं होता. Micro Macro कुछ पोषक तत्वों, फ़ूड फ़ोर्टिफ़िकेशन और पीने के पानी में क्षेत्रीय अंतर का ध्यान रखता है."
+   ],
+   [
+    "कमी पूरी करें",
+    "वे खाद्य पदार्थ खोजें जिनमें आपके ज़रूरी विटामिन और मिनरल सबसे ज़्यादा हैं."
+   ],
+   [
+    "अवशोषण समझें",
+    "मिनरल के अनुमानित अवशोषण, पोषण-रोधी तत्व, अमीनो एसिड, मिनरल अनुपात और ओमेगा-3/ओमेगा-6 संतुलन देखें."
+   ],
+   [
+    "निजी मील प्लान",
+    "अपने कैलोरी, मैक्रो और पोषण लक्ष्यों के अनुसार पूरे हफ़्ते की योजना बनाएँ."
+   ],
+   [
+    "फ़ूड डेटाबेस",
+    "USDA के पोषण डेटा के साथ लगभग 8,000 खाद्य पदार्थ. कोई व्यंजन न मिले, तो AI उसे सामग्री से तैयार करता है."
+   ],
+   [
+    "लक्ष्य और प्रगति",
+    "उम्र, वज़न, गतिविधि और मक़सद के अनुसार लक्ष्य. कैलोरी, मैक्रो, पोषक तत्व और वज़न को साफ़ चार्ट में देखें."
+   ],
+   [
+    "बैकअप और सिंक",
+    "अपनी डायरी सुरक्षित रखने और कई डिवाइस पर इस्तेमाल करने के लिए Google या Apple से साइन इन करें."
+   ]
+  ],
+  "app": {
+   "monthly": "मासिक",
+   "sixMonth": "6 महीने",
+   "annual": "वार्षिक",
+   "billedSix": "हर 6 महीने में बिल",
+   "billedAnnual": "वर्ष में एक बार बिल",
+   "best": "सर्वोत्तम मूल्य",
+   "save": "{percent}% बचाएं",
+   "perMonth": "{price} / महीना",
+   "terms": "उपयोग की शर्तें",
+   "privacy": "गोपनीयता नीति",
+   "del": "खाता हटाएं"
+  }
+ },
+ "ja": {
+  "title": "Micro Macro AIカロリー計算",
+  "short": "写真を撮るだけのAIカロリー計算。PFC、ビタミン、ミネラルまでまとめて記録。",
+  "sections": [
+   [
+    "写真で記録",
+    "食事を撮影すると、AIが食材を認識し、カロリー、PFC、栄養素を推定します。結果を確認・修正してから日記に追加できます。"
+   ],
+   [
+    "40種類以上の栄養素",
+    "ビタミン、ミネラル、アミノ酸、オメガ3、オメガ6。摂取量を自分の目標と比べて、不足の可能性に気づけます。"
+   ],
+   [
+    "食事以外の栄養も",
+    "場所、肌のタイプ、屋外で過ごす時間から、日光でつくられるビタミンDを推定します。水道水のカルシウムやマグネシウムなどのミネラルも加算します。"
+   ],
+   [
+    "地域に合わせて調整",
+    "食品の成分は地域によって異なります。一部の栄養素、食品への栄養強化、飲料水の地域差を反映します。"
+   ],
+   [
+    "足りない栄養を補う",
+    "必要なビタミンやミネラルを多く含む食品を探せます。"
+   ],
+   [
+    "吸収を理解する",
+    "ミネラルの推定吸収量、抗栄養素、アミノ酸、ミネラルの比率、オメガ3とオメガ6のバランスを確認できます。"
+   ],
+   [
+    "自分だけの食事プラン",
+    "カロリー、PFC、栄養素の目標に合わせて1週間の食事を計画できます。"
+   ],
+   [
+    "食品データベース",
+    "USDAの栄養データに基づく約8,000食品。見つからない料理は、AIが材料から組み立てます。"
+   ],
+   [
+    "目標と進捗",
+    "年齢、体重、活動量、目的に合わせた目標を設定。カロリー、PFC、栄養素、体重の推移をグラフで確認できます。"
+   ],
+   [
+    "バックアップと同期",
+    "GoogleまたはAppleでサインインすると、日記を保存して複数の端末で使えます。"
+   ]
+  ],
+  "app": {
+   "monthly": "月額",
+   "sixMonth": "6ヶ月",
+   "annual": "年額",
+   "billedSix": "6ヶ月ごとに請求",
+   "billedAnnual": "年1回請求",
+   "best": "最高コスパ",
+   "save": "{percent}%節約",
+   "perMonth": "{price} / 月",
+   "terms": "利用規約",
+   "privacy": "プライバシーポリシー",
+   "del": "アカウント削除"
+  }
+ },
+ "ko": {
+  "title": "Micro Macro AI 칼로리 계산기",
+  "short": "사진 한 장이면 되는 AI 칼로리 계산기. 탄단지, 비타민, 미네랄까지 기록하세요.",
+  "sections": [
+   [
+    "사진으로 기록",
+    "식사를 촬영하면 AI가 재료를 인식하고 칼로리, 탄단지, 영양소를 추정합니다. 결과를 확인하고 고친 뒤 일지에 추가하세요."
+   ],
+   [
+    "40가지 이상의 영양소",
+    "비타민, 미네랄, 아미노산, 오메가-3, 오메가-6. 섭취량을 개인 목표와 비교하고 부족할 수 있는 영양소를 찾아보세요."
+   ],
+   [
+    "음식 외의 영양도",
+    "위치, 피부 타입, 야외 시간을 바탕으로 햇빛으로 만들어지는 비타민 D를 추정합니다. 수돗물의 칼슘, 마그네슘 등 미네랄도 함께 계산합니다."
+   ],
+   [
+    "지역에 맞게 조정",
+    "식품의 성분은 지역마다 다릅니다. 일부 영양소, 식품 강화, 식수의 지역별 차이를 반영합니다."
+   ],
+   [
+    "부족한 영양 채우기",
+    "필요한 비타민과 미네랄이 풍부한 식품을 찾아보세요."
+   ],
+   [
+    "흡수 이해하기",
+    "미네랄 추정 흡수량, 항영양소, 아미노산, 미네랄 비율, 오메가-3와 오메가-6의 균형을 확인하세요."
+   ],
+   [
+    "나만의 식단 플랜",
+    "칼로리, 탄단지, 영양소 목표에 맞춰 한 주 식단을 계획하세요."
+   ],
+   [
+    "식품 데이터베이스",
+    "USDA 영양 데이터를 바탕으로 한 약 8,000개 식품. 없는 요리는 AI가 재료를 바탕으로 구성해 줍니다."
+   ],
+   [
+    "목표와 진행 상황",
+    "나이, 체중, 활동량, 목적에 맞는 목표를 받아 보세요. 칼로리, 탄단지, 영양소, 체중을 그래프로 확인할 수 있습니다."
+   ],
+   [
+    "백업 및 동기화",
+    "Google 또는 Apple로 로그인하면 일지를 저장하고 여러 기기에서 사용할 수 있습니다."
+   ]
+  ],
+  "app": {
+   "monthly": "월간",
+   "sixMonth": "6개월",
+   "annual": "연간",
+   "billedSix": "6개월마다 결제",
+   "billedAnnual": "1년에 한 번 결제",
+   "best": "최고의 혜택",
+   "save": "{percent}% 할인",
+   "perMonth": "{price} / 월",
+   "terms": "이용 약관",
+   "privacy": "개인정보 처리방침",
+   "del": "계정 삭제"
+  }
+ },
+ "zh": {
+  "title": "Micro Macro AI卡路里计算器",
+  "short": "AI卡路里计算器：拍照即可记录热量、三大营养素、维生素和矿物质。",
+  "sections": [
+   [
+    "拍照记录",
+    "拍下你的餐食，AI会识别食材并估算热量、三大营养素和其他营养素。确认并调整结果后，再加入饮食日记。"
+   ],
+   [
+    "40多种营养素",
+    "维生素、矿物质、氨基酸、Omega-3和Omega-6：将摄入量与个人目标对比，发现可能的缺口。"
+   ],
+   [
+    "不只来自食物",
+    "根据所在位置、肤质和户外时间，估算皮肤经阳光照射产生的维生素D。自来水中的钙、镁等矿物质也会计入。"
+   ],
+   [
+    "按地区调整",
+    "各地食物的成分并不相同。Micro Macro 会考虑部分营养素、食品强化和饮用水的地区差异。"
+   ],
+   [
+    "补足营养缺口",
+    "找到富含你所需维生素和矿物质的食物。"
+   ],
+   [
+    "了解吸收",
+    "查看矿物质的估算吸收量、抗营养素、氨基酸、矿物质比例，以及Omega-3与Omega-6的平衡。"
+   ],
+   [
+    "个人膳食计划",
+    "按照热量、三大营养素和其他营养目标，安排一周的饮食。"
+   ],
+   [
+    "食物数据库",
+    "近8000种食物，采用USDA营养数据。如果找不到某道菜，AI会根据食材为你组合出来。"
+   ],
+   [
+    "目标与进度",
+    "根据年龄、体重、活动量和目的设定目标。用清晰的图表查看热量、营养素和体重变化。"
+   ],
+   [
+    "备份与同步",
+    "使用 Google 或 Apple 登录，保存饮食日记并在多台设备上使用。"
+   ]
+  ],
+  "app": {
+   "monthly": "每月",
+   "sixMonth": "6个月",
+   "annual": "每年",
+   "billedSix": "每6个月计费",
+   "billedAnnual": "每年计费一次",
+   "best": "最超值",
+   "save": "节省{percent}%",
+   "perMonth": "{price} / 月",
+   "terms": "使用条款",
+   "privacy": "隐私政策",
+   "del": "删除账户"
+  }
+ },
+ "ar": {
+  "title": "Micro Macro حاسبة سعرات AI",
+  "short": "حاسبة سعرات بالذكاء الاصطناعي: ماكروز وفيتامينات ومعادن. صورة واحدة تكفي.",
+  "sections": [
+   [
+    "التسجيل بالصورة",
+    "صوّر وجبتك ليتعرّف الذكاء الاصطناعي على المكونات ويقدّر السعرات والماكروز والعناصر الغذائية. راجع النتيجة وعدّلها قبل إضافتها إلى يومياتك."
+   ],
+   [
+    "أكثر من 40 عنصرًا غذائيًا",
+    "فيتامينات ومعادن وأحماض أمينية وأوميغا 3 وأوميغا 6: قارن ما تتناوله بأهدافك الشخصية واكتشف النقص المحتمل."
+   ],
+   [
+    "ليس من الطعام فقط",
+    "قدّر فيتامين D الذي تنتجه بشرتك من الشمس حسب موقعك ونوع بشرتك ووقتك في الخارج. ويُحتسب أيضًا الكالسيوم والمغنيسيوم والمعادن الأخرى في مياه الصنبور."
+   ],
+   [
+    "معدَّل حسب منطقتك",
+    "يختلف تركيب الأطعمة حول العالم. يراعي Micro Macro الفروق الإقليمية في بعض العناصر الغذائية وتدعيم الأغذية ومياه الشرب."
+   ],
+   [
+    "سدّ النقص",
+    "اعثر على الأطعمة الأغنى بالفيتامينات والمعادن التي تحتاجها."
+   ],
+   [
+    "افهم الامتصاص",
+    "اطّلع على الامتصاص التقديري للمعادن ومضادات المغذيات والأحماض الأمينية ونسب المعادن وتوازن أوميغا 3 وأوميغا 6."
+   ],
+   [
+    "خطة وجبات شخصية",
+    "خطّط أسبوعك وفق أهدافك من السعرات والماكروز والعناصر الغذائية."
+   ],
+   [
+    "قاعدة بيانات الأطعمة",
+    "ما يقارب 8000 صنف غذائي ببيانات USDA. وإذا لم تجد طبقًا، يركّبه الذكاء الاصطناعي من مكوّناته."
+   ],
+   [
+    "الأهداف والتقدّم",
+    "أهداف حسب عمرك ووزنك ونشاطك وغايتك. تابع السعرات والماكروز والعناصر الغذائية والوزن في رسوم بيانية واضحة."
+   ],
+   [
+    "النسخ الاحتياطي والمزامنة",
+    "سجّل الدخول عبر Google أو Apple لحفظ يومياتك واستخدامها على عدة أجهزة."
+   ]
+  ],
+  "app": {
+   "monthly": "شهري",
+   "sixMonth": "6 أشهر",
+   "annual": "سنوي",
+   "billedSix": "يُفوتر كل 6 أشهر",
+   "billedAnnual": "يُفوتر مرة في السنة",
+   "best": "أفضل قيمة",
+   "save": "وفّر {percent}%",
+   "perMonth": "{price} / شهر",
+   "terms": "شروط الاستخدام",
+   "privacy": "سياسة الخصوصية",
+   "del": "حذف الحساب"
+  }
+ },
+ "fa": {
+  "title": "Micro Macro کالری‌شمار هوشمند",
+  "short": "کالری‌شمار هوش مصنوعی: درشت‌مغذی‌ها، ویتامین‌ها و مواد معدنی. فقط یک عکس.",
+  "sections": [
+   [
+    "ثبت با عکس",
+    "از غذایت عکس بگیر تا هوش مصنوعی مواد آن را تشخیص دهد و کالری، درشت‌مغذی‌ها و مواد مغذی را تخمین بزند. پیش از افزودن به دفترچه، نتیجه را بررسی و اصلاح کن."
+   ],
+   [
+    "بیش از ۴۰ ماده مغذی",
+    "ویتامین‌ها، مواد معدنی، اسیدهای آمینه، امگا ۳ و امگا ۶: دریافتت را با هدف‌های شخصی مقایسه کن و کمبودهای احتمالی را ببین."
+   ],
+   [
+    "نه فقط از غذا",
+    "ویتامین D ساخته‌شده در پوستت از نور خورشید را بر اساس مکان، نوع پوست و زمان بیرون بودن تخمین بزن. کلسیم، منیزیم و دیگر مواد معدنی آب لوله‌کشی هم حساب می‌شوند."
+   ],
+   [
+    "تنظیم‌شده برای منطقه‌ات",
+    "غذاها همه‌جا یکسان نیستند. Micro Macro تفاوت‌های منطقه‌ای در برخی مواد مغذی، غنی‌سازی مواد غذایی و آب آشامیدنی را در نظر می‌گیرد."
+   ],
+   [
+    "جبران کمبودها",
+    "غذاهایی را پیدا کن که بیشترین ویتامین و مواد معدنی موردنیازت را دارند."
+   ],
+   [
+    "شناخت جذب",
+    "جذب تخمینی مواد معدنی، ضدمغذی‌ها، اسیدهای آمینه، نسبت مواد معدنی و تعادل امگا ۳ و امگا ۶ را ببین."
+   ],
+   [
+    "برنامه غذایی شخصی",
+    "هفته‌ات را بر اساس هدف‌های کالری، درشت‌مغذی‌ها و مواد مغذی برنامه‌ریزی کن."
+   ],
+   [
+    "پایگاه داده غذاها",
+    "نزدیک به ۸۰۰۰ ماده غذایی با داده‌های USDA. اگر غذایی نبود، هوش مصنوعی آن را از مواد تشکیل‌دهنده‌اش می‌سازد."
+   ],
+   [
+    "هدف‌ها و پیشرفت",
+    "هدف‌ها بر اساس سن، وزن، فعالیت و خواسته‌ات. کالری، درشت‌مغذی‌ها، مواد مغذی و وزن را در نمودارهای روشن دنبال کن."
+   ],
+   [
+    "پشتیبان‌گیری و همگام‌سازی",
+    "با Google یا Apple وارد شو تا دفترچه‌ات ذخیره شود و روی چند دستگاه در دسترس باشد."
+   ]
+  ],
+  "app": {
+   "monthly": "ماهانه",
+   "sixMonth": "۶ ماه",
+   "annual": "سالانه",
+   "billedSix": "صورت‌حساب هر ۶ ماه",
+   "billedAnnual": "صورت‌حساب سالی یکبار",
+   "best": "بهترین ارزش",
+   "save": "{percent}% صرفه‌جویی",
+   "perMonth": "{price} / ماه",
+   "terms": "شرایط استفاده",
+   "privacy": "سیاست حفظ حریم خصوصی",
+   "del": "حذف حساب"
+  }
+ },
+ "pl": {
+  "title": "Micro Macro Licznik Kalorii AI",
+  "short": "Licznik kalorii AI: makro, witaminy i minerały. Wystarczy zdjęcie posiłku.",
+  "sections": [
+   [
+    "ZAPIS ZE ZDJĘCIA",
+    "Zrób zdjęcie posiłku: AI rozpozna składniki i oszacuje kalorie, makro i składniki odżywcze. Sprawdź i popraw wynik, zanim trafi do dziennika."
+   ],
+   [
+    "PONAD 40 SKŁADNIKÓW",
+    "Witaminy, minerały, aminokwasy, omega-3 i omega-6: porównuj spożycie z własnymi celami i wykrywaj możliwe niedobory."
+   ],
+   [
+    "NIE TYLKO JEDZENIE",
+    "Oszacuj, ile witaminy D wytwarza twoja skóra na słońcu, na podstawie miejsca, typu skóry i czasu na zewnątrz. Liczą się też wapń, magnez i inne minerały z wody z kranu."
+   ],
+   [
+    "DOSTOSOWANE DO REGIONU",
+    "Żywność różni się w zależności od miejsca. Micro Macro uwzględnia regionalne różnice w wybranych składnikach, wzbogacaniu żywności i wodzie pitnej."
+   ],
+   [
+    "UZUPEŁNIJ NIEDOBORY",
+    "Znajdź produkty najbogatsze w witaminy i minerały, których potrzebujesz."
+   ],
+   [
+    "ZROZUM WCHŁANIANIE",
+    "Zobacz szacowane wchłanianie minerałów, antyskładniki odżywcze, aminokwasy, proporcje minerałów oraz równowagę omega-3 i omega-6."
+   ],
+   [
+    "WŁASNY PLAN POSIŁKÓW",
+    "Zaplanuj tydzień według swoich celów kalorycznych, makro i składników odżywczych."
+   ],
+   [
+    "BAZA PRODUKTÓW",
+    "Prawie 8000 produktów z danymi USDA. Gdy brakuje dania, AI złoży je ze składników."
+   ],
+   [
+    "CELE I POSTĘPY",
+    "Cele według wieku, wagi, aktywności i zamierzeń. Śledź kalorie, makro, składniki i wagę na czytelnych wykresach."
+   ],
+   [
+    "KOPIA ZAPASOWA I SYNCHRONIZACJA",
+    "Zaloguj się przez Google lub Apple, aby zachować dziennik i korzystać z niego na wielu urządzeniach."
+   ]
+  ],
+  "app": {
+   "monthly": "Miesięcznie",
+   "sixMonth": "6 miesięcy",
+   "annual": "Rocznie",
+   "billedSix": "płatność co 6 miesięcy",
+   "billedAnnual": "płatność raz w roku",
+   "best": "NAJLEPSZA OFERTA",
+   "save": "oszczędzasz {percent}%",
+   "perMonth": "{price} / mies.",
+   "terms": "Warunki użytkowania",
+   "privacy": "Polityka prywatności",
+   "del": "Usuń konto"
+  }
+ },
+ "cs": {
+  "title": "Micro Macro AI Počítadlo kcal",
+  "short": "AI počítadlo kalorií: sleduj makra, vitamíny a minerály. Stačí fotka jídla.",
+  "sections": [
+   [
+    "ZÁPIS POMOCÍ FOTKY",
+    "Vyfoť jídlo: AI rozpozná suroviny a odhadne kalorie, makra a živiny. Výsledek zkontroluješ a upravíš, než ho přidáš do deníku."
+   ],
+   [
+    "PŘES 40 ŽIVIN",
+    "Vitamíny, minerály, aminokyseliny, omega-3 a omega-6: porovnej příjem s osobními cíli a odhal možné nedostatky."
+   ],
+   [
+    "NEJEN Z JÍDLA",
+    "Odhadni, kolik vitamínu D si kůže vytvoří na slunci podle místa, typu pokožky a času venku. Započítá se i vápník, hořčík a další minerály z vody z kohoutku."
+   ],
+   [
+    "UPRAVENO PRO TVŮJ REGION",
+    "Potraviny nejsou všude stejné. Micro Macro zohledňuje regionální rozdíly u vybraných živin, obohacování potravin a pitné vody."
+   ],
+   [
+    "DOPLŇ, CO CHYBÍ",
+    "Najdi potraviny nejbohatší na vitamíny a minerály, které potřebuješ."
+   ],
+   [
+    "POCHOP VSTŘEBÁVÁNÍ",
+    "Podívej se na odhad vstřebávání minerálů, antinutrienty, aminokyseliny, poměry minerálů a rovnováhu omega-3 a omega-6."
+   ],
+   [
+    "OSOBNÍ JÍDELNÍČEK",
+    "Naplánuj si týden podle svých cílů pro kalorie, makra a živiny."
+   ],
+   [
+    "DATABÁZE POTRAVIN",
+    "Téměř 8 000 potravin s údaji USDA. Když nějaké jídlo chybí, AI ho sestaví z ingrediencí."
+   ],
+   [
+    "CÍLE A POKROK",
+    "Cíle podle věku, váhy, aktivity a záměru. Sleduj kalorie, makra, živiny a váhu v přehledných grafech."
+   ],
+   [
+    "ZÁLOHA A SYNCHRONIZACE",
+    "Přihlas se přes Google nebo Apple a měj deník zálohovaný a dostupný na více zařízeních."
+   ]
+  ],
+  "app": {
+   "monthly": "Měsíčně",
+   "sixMonth": "6 měsíců",
+   "annual": "Ročně",
+   "billedSix": "účtováno každých 6 měsíců",
+   "billedAnnual": "účtováno jednou ročně",
+   "best": "NEJVÝHODNĚJŠÍ",
+   "save": "ušetříte {percent} %",
+   "perMonth": "{price} / měsíc",
+   "terms": "Podmínky použití",
+   "privacy": "Zásady ochrany osobních údajů",
+   "del": "Odstranit účet"
+  }
+ },
+ "sk": {
+  "title": "Micro Macro AI Počítadlo kcal",
+  "short": "AI počítadlo kalórií: sleduj makrá, vitamíny a minerály. Stačí fotka jedla.",
+  "sections": [
+   [
+    "ZÁPIS POMOCOU FOTKY",
+    "Odfoť jedlo: AI rozpozná suroviny a odhadne kalórie, makrá a živiny. Výsledok skontroluješ a upravíš, než ho pridáš do denníka."
+   ],
+   [
+    "VYŠE 40 ŽIVÍN",
+    "Vitamíny, minerály, aminokyseliny, omega-3 a omega-6: porovnaj príjem s osobnými cieľmi a odhaľ možné nedostatky."
+   ],
+   [
+    "NIELEN Z JEDLA",
+    "Odhadni, koľko vitamínu D si pokožka vytvorí na slnku podľa miesta, typu pokožky a času vonku. Započíta sa aj vápnik, horčík a ďalšie minerály z vody z vodovodu."
+   ],
+   [
+    "UPRAVENÉ PRE TVOJ REGIÓN",
+    "Potraviny nie sú všade rovnaké. Micro Macro zohľadňuje regionálne rozdiely pri vybraných živinách, obohacovaní potravín a pitnej vode."
+   ],
+   [
+    "DOPLŇ, ČO CHÝBA",
+    "Nájdi potraviny najbohatšie na vitamíny a minerály, ktoré potrebuješ."
+   ],
+   [
+    "POCHOP VSTREBÁVANIE",
+    "Pozri si odhad vstrebávania minerálov, antinutrienty, aminokyseliny, pomery minerálov a rovnováhu omega-3 a omega-6."
+   ],
+   [
+    "OSOBNÝ JEDÁLNIČEK",
+    "Naplánuj si týždeň podľa svojich cieľov pre kalórie, makrá a živiny."
+   ],
+   [
+    "DATABÁZA POTRAVÍN",
+    "Takmer 8 000 potravín s údajmi USDA. Keď nejaké jedlo chýba, AI ho zostaví z ingrediencií."
+   ],
+   [
+    "CIELE A POKROK",
+    "Ciele podľa veku, hmotnosti, aktivity a zámeru. Sleduj kalórie, makrá, živiny a hmotnosť v prehľadných grafoch."
+   ],
+   [
+    "ZÁLOHA A SYNCHRONIZÁCIA",
+    "Prihlás sa cez Google alebo Apple a maj denník zálohovaný a dostupný na viacerých zariadeniach."
+   ]
+  ],
+  "app": {
+   "monthly": "Mesačne",
+   "sixMonth": "6 mesiacov",
+   "annual": "Ročne",
+   "billedSix": "účtované každých 6 mesiacov",
+   "billedAnnual": "účtované raz ročne",
+   "best": "NAJVÝHODNEJŠIE",
+   "save": "ušetríte {percent} %",
+   "perMonth": "{price} / mesiac",
+   "terms": "Podmienky používania",
+   "privacy": "Zásady ochrany osobných údajov",
+   "del": "Odstrániť účet"
+  }
+ },
+ "hu": {
+  "title": "Micro Macro Kalóriaszámláló AI",
+  "short": "AI kalóriaszámláló: makrók, vitaminok, ásványi anyagok. Elég egy fotó.",
+  "sections": [
+   [
+    "NAPLÓZÁS FOTÓVAL",
+    "Fotózd le az ételt: az AI felismeri a hozzávalókat, és megbecsüli a kalóriát, a makrókat és a tápanyagokat. Ellenőrizd és javítsd az eredményt, mielőtt a naplóba kerül."
+   ],
+   [
+    "TÖBB MINT 40 TÁPANYAG",
+    "Vitaminok, ásványi anyagok, aminosavak, omega-3 és omega-6: hasonlítsd össze a beviteledet a személyes céljaiddal, és vedd észre a lehetséges hiányokat."
+   ],
+   [
+    "NEM CSAK ÉTELBŐL",
+    "Becsüld meg, mennyi D-vitamint termel a bőröd a napon a helyed, a bőrtípusod és a szabadban töltött idő alapján. A csapvíz kalciuma, magnéziuma és más ásványi anyagai is számítanak."
+   ],
+   [
+    "A RÉGIÓDHOZ IGAZÍTVA",
+    "Az élelmiszerek nem mindenhol egyformák. A Micro Macro figyelembe veszi egyes tápanyagok, az élelmiszer-dúsítás és az ivóvíz regionális különbségeit."
+   ],
+   [
+    "PÓTOLD A HIÁNYT",
+    "Találd meg azokat az ételeket, amelyek a legtöbbet adják a neked szükséges vitaminokból és ásványi anyagokból."
+   ],
+   [
+    "ÉRTSD MEG A FELSZÍVÓDÁST",
+    "Nézd meg az ásványi anyagok becsült felszívódását, az antinutrienseket, az aminosavakat, az ásványi anyagok arányait és az omega-3/omega-6 egyensúlyt."
+   ],
+   [
+    "SZEMÉLYES ÉTREND",
+    "Tervezd meg a heted a kalória-, makró- és tápanyagcéljaid szerint."
+   ],
+   [
+    "ÉLELMISZER-ADATBÁZIS",
+    "Közel 8000 élelmiszer az USDA tápértékadataival. Ha hiányzik egy étel, az AI összeállítja az összetevőiből."
+   ],
+   [
+    "CÉLOK ÉS HALADÁS",
+    "Célok életkor, testsúly, aktivitás és szándék szerint. Kövesd a kalóriát, a makrókat, a tápanyagokat és a súlyodat áttekinthető grafikonokon."
+   ],
+   [
+    "MENTÉS ÉS SZINKRONIZÁLÁS",
+    "Jelentkezz be Google- vagy Apple-fiókkal, hogy a naplód mentve legyen, és több eszközön is elérd."
+   ]
+  ],
+  "app": {
+   "monthly": "Havi",
+   "sixMonth": "6 hónap",
+   "annual": "Éves",
+   "billedSix": "6 havonta számlázva",
+   "billedAnnual": "évente egyszer számlázva",
+   "best": "LEGJOBB AJÁNLAT",
+   "save": "{percent}% megtakarítás",
+   "perMonth": "{price} / hó",
+   "terms": "Felhasználási feltételek",
+   "privacy": "Adatvédelmi szabályzat",
+   "del": "Fiók törlése"
+  }
+ },
+ "sr": {
+  "title": "Micro Macro AI Brojač Kalorija",
+  "short": "AI brojač kalorija: prati makroe, vitamine i minerale. Dovoljna je fotografija.",
+  "sections": [
+   [
+    "UNOS FOTOGRAFIJOM",
+    "Slikaj obrok: AI prepoznaje sastojke i procenjuje kalorije, makroe i nutrijente. Proveri i ispravi rezultat pre nego što ga dodaš u dnevnik."
+   ],
+   [
+    "PREKO 40 NUTRIJENATA",
+    "Vitamini, minerali, aminokiseline, omega-3 i omega-6: uporedi unos sa ličnim ciljevima i otkrij moguće manjkove."
+   ],
+   [
+    "NE SAMO IZ HRANE",
+    "Proceni koliko vitamina D koža stvara na suncu prema mestu, tipu kože i vremenu napolju. Računaju se i kalcijum, magnezijum i drugi minerali iz vode iz slavine."
+   ],
+   [
+    "PRILAGOĐENO TVOM REGIONU",
+    "Hrana nije svuda ista. Micro Macro uzima u obzir regionalne razlike u pojedinim nutrijentima, obogaćivanju hrane i vodi za piće."
+   ],
+   [
+    "NADOKNADI MANJAK",
+    "Pronađi namirnice najbogatije vitaminima i mineralima koji su ti potrebni."
+   ],
+   [
+    "RAZUMI APSORPCIJU",
+    "Pogledaj procenjenu apsorpciju minerala, antinutrijente, aminokiseline, odnose minerala i ravnotežu omega-3 i omega-6."
+   ],
+   [
+    "LIČNI PLAN ISHRANE",
+    "Isplaniraj nedelju prema svojim ciljevima za kalorije, makroe i nutrijente."
+   ],
+   [
+    "BAZA NAMIRNICA",
+    "Skoro 8.000 namirnica sa USDA podacima. Ako neko jelo nedostaje, AI ga sastavlja od sastojaka."
+   ],
+   [
+    "CILJEVI I NAPREDAK",
+    "Ciljevi prema godinama, težini, aktivnosti i nameri. Prati kalorije, makroe, nutrijente i težinu na preglednim grafikonima."
+   ],
+   [
+    "REZERVNA KOPIJA I SINHRONIZACIJA",
+    "Prijavi se preko Google ili Apple naloga da sačuvaš dnevnik i koristiš ga na više uređaja."
+   ]
+  ],
+  "app": {
+   "monthly": "Mesečno",
+   "sixMonth": "6 meseci",
+   "annual": "Godišnje",
+   "billedSix": "naplaćuje se svakih 6 meseci",
+   "billedAnnual": "naplaćuje se jednom godišnje",
+   "best": "NAJPOVOLJNIJE",
+   "save": "uštedi {percent}%",
+   "perMonth": "{price} / mesec",
+   "terms": "Uslovi korišćenja",
+   "privacy": "Politika privatnosti",
+   "del": "Obriši nalog"
+  }
+ },
+ "ru": {
+  "title": "Micro Macro Счётчик калорий ИИ",
+  "short": "Счётчик калорий с ИИ: БЖУ, витамины и минералы. Достаточно фото.",
+  "sections": [
+   [
+    "ЗАПИСЬ ПО ФОТО",
+    "Сфотографируйте блюдо: ИИ распознает ингредиенты и оценит калории, БЖУ и нутриенты. Проверьте и исправьте результат, прежде чем добавить его в дневник."
+   ],
+   [
+    "БОЛЕЕ 40 НУТРИЕНТОВ",
+    "Витамины, минералы, аминокислоты, омега-3 и омега-6: сравнивайте потребление с личными целями и замечайте возможные дефициты."
+   ],
+   [
+    "НЕ ТОЛЬКО ЕДА",
+    "Оцените, сколько витамина D кожа вырабатывает на солнце, с учётом места, типа кожи и времени на улице. Кальций, магний и другие минералы из водопроводной воды тоже учитываются."
+   ],
+   [
+    "С УЧЁТОМ ВАШЕГО РЕГИОНА",
+    "Состав продуктов в мире различается. Micro Macro учитывает региональные различия по отдельным нутриентам, обогащению продуктов и питьевой воде."
+   ],
+   [
+    "ВОСПОЛНИТЕ ДЕФИЦИТЫ",
+    "Находите продукты, богатые нужными вам витаминами и минералами."
+   ],
+   [
+    "ПОЙМИТЕ УСВОЕНИЕ",
+    "Смотрите оценку усвоения минералов, антинутриенты, аминокислоты, соотношения минералов и баланс омега-3 и омега-6."
+   ],
+   [
+    "ЛИЧНЫЙ ПЛАН ПИТАНИЯ",
+    "Планируйте неделю под свои цели по калориям, БЖУ и нутриентам."
+   ],
+   [
+    "БАЗА ПРОДУКТОВ",
+    "Почти 8000 продуктов с данными USDA. Если блюда нет в базе, ИИ соберёт его из ингредиентов."
+   ],
+   [
+    "ЦЕЛИ И ПРОГРЕСС",
+    "Цели по возрасту, весу, активности и задаче. Следите за калориями, БЖУ, нутриентами и весом на понятных графиках."
+   ],
+   [
+    "РЕЗЕРВНАЯ КОПИЯ И СИНХРОНИЗАЦИЯ",
+    "Войдите через Google или Apple, чтобы сохранить дневник и пользоваться им на разных устройствах."
+   ]
+  ],
+  "app": {
+   "monthly": "Ежемесячно",
+   "sixMonth": "6 месяцев",
+   "annual": "Ежегодно",
+   "billedSix": "счёт каждые 6 месяцев",
+   "billedAnnual": "счёт один раз в год",
+   "best": "ЛУЧШАЯ ЦЕНА",
+   "save": "экономия {percent}%",
+   "perMonth": "{price} / мес.",
+   "terms": "Условия использования",
+   "privacy": "Политика конфиденциальности",
+   "del": "Удалить аккаунт"
+  }
+ },
+ "tr": {
+  "title": "Micro Macro AI Kalori Sayacı",
+  "short": "Yapay zekâlı kalori sayacı: makro, vitamin ve mineraller. Bir fotoğraf yeter.",
+  "sections": [
+   [
+    "FOTOĞRAFLA KAYIT",
+    "Öğününün fotoğrafını çek: yapay zekâ malzemeleri tanır; kalori, makro ve besin değerlerini tahmin eder. Günlüğüne eklemeden önce sonucu kontrol edip düzeltebilirsin."
+   ],
+   [
+    "40'TAN FAZLA BESİN ÖĞESİ",
+    "Vitaminler, mineraller, amino asitler, omega-3 ve omega-6: aldıklarını kişisel hedeflerinle karşılaştır, olası eksikleri gör."
+   ],
+   [
+    "YEMEKTEN FAZLASI",
+    "Cildinin güneşte ürettiği D vitaminini konumuna, cilt tipine ve dışarıda geçirdiğin süreye göre tahmin et. Musluk suyundaki kalsiyum, magnezyum ve diğer mineraller de hesaba katılır."
+   ],
+   [
+    "BÖLGENE GÖRE AYARLI",
+    "Gıdalar her yerde aynı değildir. Micro Macro bazı besin öğelerinde, gıda zenginleştirmede ve içme suyunda bölgesel farkları dikkate alır."
+   ],
+   [
+    "AÇIKLARI KAPAT",
+    "İhtiyacın olan vitamin ve mineraller açısından en zengin gıdaları bul."
+   ],
+   [
+    "EMİLİMİ ANLA",
+    "Tahmini mineral emilimini, antibesinleri, amino asitleri, mineral oranlarını ve omega-3/omega-6 dengesini incele."
+   ],
+   [
+    "KİŞİSEL ÖĞÜN PLANI",
+    "Haftanı kalori, makro ve besin hedeflerine göre planla."
+   ],
+   [
+    "GIDA VERİTABANI",
+    "USDA verileriyle yaklaşık 8.000 gıda. Bir yemek eksikse yapay zekâ onu malzemelerinden oluşturur."
+   ],
+   [
+    "HEDEFLER VE İLERLEME",
+    "Yaşına, kilona, aktivitene ve amacına göre hedefler. Kalori, makro, besin ve kilonu anlaşılır grafiklerle takip et."
+   ],
+   [
+    "YEDEKLEME VE EŞİTLEME",
+    "Günlüğünü yedeklemek ve birden fazla cihazda kullanmak için Google veya Apple ile giriş yap."
+   ]
+  ],
+  "app": {
+   "monthly": "Aylık",
+   "sixMonth": "6 Ay",
+   "annual": "Yıllık",
+   "billedSix": "6 ayda bir faturalandırılır",
+   "billedAnnual": "yılda bir faturalandırılır",
+   "best": "EN İYİ DEĞER",
+   "save": "{percent}% tasarruf",
+   "perMonth": "{price} / ay",
+   "terms": "Kullanım Koşulları",
+   "privacy": "Gizlilik Politikası",
+   "del": "Hesabı sil"
+  }
+ },
+ "de": {
+  "title": "Micro Macro KI Kalorienzähler",
+  "short": "KI-Kalorienzähler: Makros, Vitamine & Mineralstoffe tracken. Foto statt Tippen.",
+  "sections": [
+   [
+    "KI-FOTO-ERFASSUNG",
+    "Fotografiere deine Mahlzeit. Die KI erkennt die Zutaten und schätzt Kalorien, Makros und Nährstoffe. Du prüfst und korrigierst das Ergebnis, bevor es in dein Tagebuch kommt."
+   ],
+   [
+    "ÜBER 40 NÄHRSTOFFE",
+    "Vitamine, Mineralstoffe, Aminosäuren, Omega-3 und Omega-6: Vergleiche deine Zufuhr mit persönlichen Zielwerten und erkenne mögliche Lücken."
+   ],
+   [
+    "NICHT NUR AUS DEM ESSEN",
+    "Schätze, wie viel Vitamin D deine Haut durch Sonnenlicht bildet – nach Standort, Hauttyp und Zeit im Freien. Kalzium, Magnesium und andere Mineralstoffe aus deinem Leitungswasser zählen mit."
+   ],
+   [
+    "AN DEINE REGION ANGEPASST",
+    "Lebensmittel sind nicht überall gleich. Micro Macro berücksichtigt regionale Unterschiede bei ausgewählten Nährstoffen, Anreicherung und Trinkwasser."
+   ],
+   [
+    "NÄHRSTOFFLÜCKEN SCHLIESSEN",
+    "Finde Lebensmittel, die besonders viel von dem Vitamin oder Mineralstoff liefern, der dir fehlt."
+   ],
+   [
+    "NÄHRSTOFFAUFNAHME VERSTEHEN",
+    "Sieh die geschätzte Mineralstoffaufnahme, Antinährstoffe, Aminosäuren, Mineralstoffverhältnisse und die Balance von Omega-3 zu Omega-6."
+   ],
+   [
+    "PERSÖNLICHER ERNÄHRUNGSPLAN",
+    "Plane deine Woche passend zu deinen Kalorien-, Makro- und Nährstoffzielen."
+   ],
+   [
+    "LEBENSMITTELDATENBANK",
+    "Fast 8.000 Lebensmittel mit USDA-Nährwertdaten. Fehlt ein Gericht, stellt die KI es aus seinen Zutaten zusammen."
+   ],
+   [
+    "ZIELE UND FORTSCHRITT",
+    "Ziele nach Alter, Gewicht, Aktivität und Vorhaben. Verfolge Kalorien, Makros, Nährstoffe und Gewicht in übersichtlichen Diagrammen."
+   ],
+   [
+    "BACKUP & SYNC",
+    "Melde dich mit Google oder Apple an, um dein Tagebuch zu sichern und auf mehreren Geräten zu nutzen."
+   ]
+  ],
+  "app": {
+   "monthly": "Monatlich",
+   "sixMonth": "6 Monate",
+   "annual": "Jährlich",
+   "billedSix": "alle 6 Monate abgerechnet",
+   "billedAnnual": "einmal im Jahr abgerechnet",
+   "best": "BESTES ANGEBOT",
+   "save": "spare {percent}%",
+   "perMonth": "{price} / Monat",
+   "terms": "Nutzungsbedingungen",
+   "privacy": "Datenschutzrichtlinie",
+   "del": "Konto löschen"
+  }
+ },
+ "fr": {
+  "title": "Micro Macro Compteur Calories",
+  "short": "Compteur de calories IA : macros, vitamines et minéraux. Une photo suffit.",
+  "sections": [
+   [
+    "SUIVI PAR PHOTO AVEC L'IA",
+    "Prenez votre repas en photo : l'IA reconnaît les ingrédients et estime calories, macros et nutriments. Vérifiez et ajustez le résultat avant de l'ajouter à votre journal."
+   ],
+   [
+    "PLUS DE 40 NUTRIMENTS",
+    "Vitamines, minéraux, acides aminés, oméga-3 et oméga-6 : comparez vos apports à vos objectifs personnels et repérez les manques éventuels."
+   ],
+   [
+    "AU-DELÀ DE L'ASSIETTE",
+    "Estimez la vitamine D produite par votre peau au soleil selon votre position, votre type de peau et le temps passé dehors. Comptez aussi le calcium, le magnésium et les autres minéraux de l'eau du robinet."
+   ],
+   [
+    "ADAPTÉ À VOTRE RÉGION",
+    "La composition des aliments varie dans le monde. Micro Macro tient compte des différences régionales pour certains nutriments, l'enrichissement des aliments et l'eau potable."
+   ],
+   [
+    "COMBLEZ LES MANQUES",
+    "Trouvez les aliments les plus riches en vitamines et minéraux dont vous avez besoin."
+   ],
+   [
+    "COMPRENEZ L'ABSORPTION",
+    "Consultez l'absorption estimée des minéraux, les antinutriments, les acides aminés, les rapports entre minéraux et l'équilibre oméga-3/oméga-6."
+   ],
+   [
+    "PLAN DE REPAS PERSONNALISÉ",
+    "Planifiez votre semaine selon vos objectifs de calories, de macros et de nutriments."
+   ],
+   [
+    "BASE D'ALIMENTS",
+    "Près de 8 000 aliments avec les données nutritionnelles de l'USDA. Un plat manque ? L'IA le compose à partir de ses ingrédients."
+   ],
+   [
+    "OBJECTIFS ET PROGRÈS",
+    "Des objectifs selon votre âge, votre poids, votre activité et votre but. Suivez calories, macros, nutriments et poids sur des graphiques clairs."
+   ],
+   [
+    "SAUVEGARDE ET SYNCHRONISATION",
+    "Connectez-vous avec Google ou Apple pour sauvegarder votre journal et le retrouver sur tous vos appareils."
+   ]
+  ],
+  "app": {
+   "monthly": "Mensuel",
+   "sixMonth": "6 Mois",
+   "annual": "Annuel",
+   "billedSix": "facturé tous les 6 mois",
+   "billedAnnual": "facturé une fois par an",
+   "best": "MEILLEURE OFFRE",
+   "save": "économisez {percent}%",
+   "perMonth": "{price} / mois",
+   "terms": "Conditions d'utilisation",
+   "privacy": "Politique de confidentialité",
+   "del": "Supprimer le compte"
+  }
+ },
+ "es": {
+  "title": "Micro Macro Contador Calorías",
+  "short": "Contador de calorías con IA: macros, vitaminas y minerales. Basta una foto.",
+  "sections": [
+   [
+    "REGISTRO CON FOTO E IA",
+    "Haz una foto de tu plato: la IA reconoce los ingredientes y estima calorías, macros y nutrientes. Revisa y ajusta el resultado antes de añadirlo a tu diario."
+   ],
+   [
+    "MÁS DE 40 NUTRIENTES",
+    "Vitaminas, minerales, aminoácidos, omega-3 y omega-6: compara tu ingesta con objetivos personales y descubre posibles carencias."
+   ],
+   [
+    "MÁS ALLÁ DE LA COMIDA",
+    "Estima la vitamina D que produce tu piel con el sol según tu ubicación, tipo de piel y tiempo al aire libre. También cuenta el calcio, el magnesio y otros minerales del agua del grifo."
+   ],
+   [
+    "AJUSTADO A TU REGIÓN",
+    "Los alimentos no son iguales en todo el mundo. Micro Macro tiene en cuenta diferencias regionales en ciertos nutrientes, el enriquecimiento de alimentos y el agua potable."
+   ],
+   [
+    "CUBRE TUS CARENCIAS",
+    "Encuentra los alimentos más ricos en las vitaminas y minerales que necesitas."
+   ],
+   [
+    "ENTIENDE LA ABSORCIÓN",
+    "Consulta la absorción estimada de minerales, los antinutrientes, los aminoácidos, las proporciones entre minerales y el equilibrio omega-3/omega-6."
+   ],
+   [
+    "PLAN DE COMIDAS PERSONAL",
+    "Planifica tu semana según tus objetivos de calorías, macros y nutrientes."
+   ],
+   [
+    "BASE DE ALIMENTOS",
+    "Casi 8.000 alimentos con datos nutricionales del USDA. Si falta un plato, la IA lo compone a partir de sus ingredientes."
+   ],
+   [
+    "OBJETIVOS Y PROGRESO",
+    "Objetivos según tu edad, peso, actividad y meta. Sigue calorías, macros, nutrientes y peso en gráficos claros."
+   ],
+   [
+    "COPIA DE SEGURIDAD Y SINCRONIZACIÓN",
+    "Inicia sesión con Google o Apple para guardar tu diario y usarlo en varios dispositivos."
+   ]
+  ],
+  "app": {
+   "monthly": "Mensual",
+   "sixMonth": "6 Meses",
+   "annual": "Anual",
+   "billedSix": "facturado cada 6 meses",
+   "billedAnnual": "facturado una vez al año",
+   "best": "MEJOR VALOR",
+   "save": "ahorra {percent}%",
+   "perMonth": "{price} / mes",
+   "terms": "Términos de uso",
+   "privacy": "Política de privacidad",
+   "del": "Eliminar cuenta"
+  }
+ },
+ "pt": {
+  "title": "Micro Macro Contador Calorias",
+  "short": "Contador de calorias com IA: macros, vitaminas e minerais. É só tirar uma foto.",
+  "sections": [
+   [
+    "REGISTRO POR FOTO COM IA",
+    "Tire uma foto da refeição: a IA reconhece os ingredientes e estima calorias, macros e nutrientes. Revise e ajuste o resultado antes de adicionar ao diário."
+   ],
+   [
+    "MAIS DE 40 NUTRIENTES",
+    "Vitaminas, minerais, aminoácidos, ômega-3 e ômega-6: compare seu consumo com metas pessoais e descubra possíveis carências."
+   ],
+   [
+    "ALÉM DA COMIDA",
+    "Estime a vitamina D que sua pele produz com o sol conforme sua localização, tipo de pele e tempo ao ar livre. O cálcio, o magnésio e outros minerais da água da torneira também contam."
+   ],
+   [
+    "AJUSTADO À SUA REGIÃO",
+    "Os alimentos variam pelo mundo. O Micro Macro considera diferenças regionais em alguns nutrientes, na fortificação de alimentos e na água potável."
+   ],
+   [
+    "SUPRA SUAS CARÊNCIAS",
+    "Encontre os alimentos mais ricos nas vitaminas e nos minerais de que você precisa."
+   ],
+   [
+    "ENTENDA A ABSORÇÃO",
+    "Veja a absorção estimada de minerais, antinutrientes, aminoácidos, proporções entre minerais e o equilíbrio entre ômega-3 e ômega-6."
+   ],
+   [
+    "PLANO ALIMENTAR PESSOAL",
+    "Planeje a semana de acordo com suas metas de calorias, macros e nutrientes."
+   ],
+   [
+    "BANCO DE ALIMENTOS",
+    "Quase 8.000 alimentos com dados nutricionais do USDA. Se faltar um prato, a IA o monta a partir dos ingredientes."
+   ],
+   [
+    "METAS E PROGRESSO",
+    "Metas conforme idade, peso, atividade e objetivo. Acompanhe calorias, macros, nutrientes e peso em gráficos claros."
+   ],
+   [
+    "BACKUP E SINCRONIZAÇÃO",
+    "Entre com Google ou Apple para guardar seu diário e usá-lo em vários aparelhos."
+   ]
+  ],
+  "app": {
+   "monthly": "Mensal",
+   "sixMonth": "6 Meses",
+   "annual": "Anual",
+   "billedSix": "cobrado a cada 6 meses",
+   "billedAnnual": "cobrado uma vez por ano",
+   "best": "MELHOR VALOR",
+   "save": "economize {percent}%",
+   "perMonth": "{price} / mês",
+   "terms": "Termos de utilização",
+   "privacy": "Política de privacidade",
+   "del": "Excluir conta"
+  }
+ },
+ "it": {
+  "title": "Micro Macro Conta Calorie IA",
+  "short": "Conta calorie con IA: macro, vitamine e minerali. Basta una foto del piatto.",
+  "sections": [
+   [
+    "DIARIO CON FOTO E IA",
+    "Fotografa il pasto: l'IA riconosce gli ingredienti e stima calorie, macro e nutrienti. Controlla e correggi il risultato prima di aggiungerlo al diario."
+   ],
+   [
+    "OLTRE 40 NUTRIENTI",
+    "Vitamine, minerali, aminoacidi, omega-3 e omega-6: confronta ciò che assumi con obiettivi personali e scopri possibili carenze."
+   ],
+   [
+    "OLTRE IL CIBO",
+    "Stima la vitamina D prodotta dalla pelle con il sole in base a posizione, tipo di pelle e tempo all'aperto. Contano anche calcio, magnesio e altri minerali dell'acqua del rubinetto."
+   ],
+   [
+    "ADATTATO ALLA TUA REGIONE",
+    "Gli alimenti cambiano nel mondo. Micro Macro considera le differenze regionali per alcuni nutrienti, l'arricchimento degli alimenti e l'acqua potabile."
+   ],
+   [
+    "COLMA LE CARENZE",
+    "Trova gli alimenti più ricchi delle vitamine e dei minerali che ti servono."
+   ],
+   [
+    "CAPISCI L'ASSORBIMENTO",
+    "Consulta l'assorbimento stimato dei minerali, gli antinutrienti, gli aminoacidi, i rapporti tra minerali e l'equilibrio omega-3/omega-6."
+   ],
+   [
+    "PIANO ALIMENTARE PERSONALE",
+    "Pianifica la settimana in base ai tuoi obiettivi di calorie, macro e nutrienti."
+   ],
+   [
+    "DATABASE DEGLI ALIMENTI",
+    "Quasi 8.000 alimenti con dati nutrizionali USDA. Se manca un piatto, l'IA lo compone a partire dagli ingredienti."
+   ],
+   [
+    "OBIETTIVI E PROGRESSI",
+    "Obiettivi in base a età, peso, attività e traguardo. Segui calorie, macro, nutrienti e peso con grafici chiari."
+   ],
+   [
+    "BACKUP E SINCRONIZZAZIONE",
+    "Accedi con Google o Apple per salvare il diario e usarlo su più dispositivi."
+   ]
+  ],
+  "app": {
+   "monthly": "Mensile",
+   "sixMonth": "6 mesi",
+   "annual": "Annuale",
+   "billedSix": "con addebito ogni 6 mesi",
+   "billedAnnual": "con addebito una volta all'anno",
+   "best": "PIÙ CONVENIENTE",
+   "save": "risparmia il {percent}%",
+   "perMonth": "{price} / mese",
+   "terms": "Termini d'uso",
+   "privacy": "Informativa sulla privacy",
+   "del": "Elimina account"
+  }
+ },
+ "nl": {
+  "title": "Micro Macro AI Calorieënteller",
+  "short": "AI-calorieënteller: volg macro's, vitamines en mineralen. Een foto is genoeg.",
+  "sections": [
+   [
+    "LOGGEN MET EEN FOTO",
+    "Maak een foto van je maaltijd: de AI herkent de ingrediënten en schat calorieën, macro's en voedingsstoffen. Controleer en verbeter het resultaat voordat het in je dagboek komt."
+   ],
+   [
+    "MEER DAN 40 VOEDINGSSTOFFEN",
+    "Vitamines, mineralen, aminozuren, omega 3 en omega 6: vergelijk je inname met persoonlijke doelen en ontdek mogelijke tekorten."
+   ],
+   [
+    "MEER DAN ALLEEN ETEN",
+    "Schat hoeveel vitamine D je huid aanmaakt door de zon, op basis van je locatie, huidtype en tijd buiten. Ook calcium, magnesium en andere mineralen uit kraanwater tellen mee."
+   ],
+   [
+    "AANGEPAST AAN JE REGIO",
+    "Voeding is niet overal gelijk. Micro Macro houdt rekening met regionale verschillen in bepaalde voedingsstoffen, verrijking en drinkwater."
+   ],
+   [
+    "VUL TEKORTEN AAN",
+    "Vind de producten met de meeste vitamines en mineralen die jij nodig hebt."
+   ],
+   [
+    "BEGRIJP DE OPNAME",
+    "Bekijk de geschatte opname van mineralen, antinutriënten, aminozuren, mineraalverhoudingen en de balans tussen omega 3 en omega 6."
+   ],
+   [
+    "PERSOONLIJK MAALTIJDPLAN",
+    "Plan je week rond je doelen voor calorieën, macro's en voedingsstoffen."
+   ],
+   [
+    "VOEDINGSDATABASE",
+    "Bijna 8.000 voedingsmiddelen met USDA-gegevens. Ontbreekt een gerecht? Dan stelt de AI het samen uit de ingrediënten."
+   ],
+   [
+    "DOELEN EN VOORTGANG",
+    "Doelen op basis van leeftijd, gewicht, activiteit en je plan. Volg calorieën, macro's, voedingsstoffen en gewicht in heldere grafieken."
+   ],
+   [
+    "BACK-UP EN SYNCHRONISATIE",
+    "Log in met Google of Apple om je dagboek te bewaren en op meerdere apparaten te gebruiken."
+   ]
+  ],
+  "app": {
+   "monthly": "Maandelijks",
+   "sixMonth": "6 maanden",
+   "annual": "Jaarlijks",
+   "billedSix": "elke 6 maanden gefactureerd",
+   "billedAnnual": "eenmaal per jaar gefactureerd",
+   "best": "VOORDELIGST",
+   "save": "bespaar {percent}%",
+   "perMonth": "{price} / maand",
+   "terms": "Gebruiksvoorwaarden",
+   "privacy": "Privacybeleid",
+   "del": "Account verwijderen"
+  }
+ },
+ "nb": {
+  "title": "Micro Macro KI Kaloriteller",
+  "short": "KI-kaloriteller: følg makroer, vitaminer og mineraler. Et bilde er nok.",
+  "sections": [
+   [
+    "LOGG MED ET BILDE",
+    "Ta bilde av måltidet: KI-en kjenner igjen ingrediensene og anslår kalorier, makroer og næringsstoffer. Sjekk og juster resultatet før det legges i dagboken."
+   ],
+   [
+    "OVER 40 NÆRINGSSTOFFER",
+    "Vitaminer, mineraler, aminosyrer, omega-3 og omega-6: sammenlign inntaket med personlige mål og oppdag mulige mangler."
+   ],
+   [
+    "IKKE BARE FRA MAT",
+    "Anslå hvor mye D-vitamin huden lager i solen, ut fra sted, hudtype og tid ute. Kalsium, magnesium og andre mineraler fra springvannet teller også med."
+   ],
+   [
+    "TILPASSET REGIONEN DIN",
+    "Mat er ikke lik overalt. Micro Macro tar hensyn til regionale forskjeller i utvalgte næringsstoffer, beriking og drikkevann."
+   ],
+   [
+    "FYLL HULLENE",
+    "Finn matvarene som har mest av vitaminene og mineralene du trenger."
+   ],
+   [
+    "FORSTÅ OPPTAKET",
+    "Se anslått mineralopptak, antinæringsstoffer, aminosyrer, mineralforhold og balansen mellom omega-3 og omega-6."
+   ],
+   [
+    "PERSONLIG MÅLTIDSPLAN",
+    "Planlegg uken etter målene dine for kalorier, makroer og næringsstoffer."
+   ],
+   [
+    "MATDATABASE",
+    "Nesten 8 000 matvarer med næringsdata fra USDA. Mangler en rett, setter AI den sammen av ingrediensene."
+   ],
+   [
+    "MÅL OG FREMGANG",
+    "Mål ut fra alder, vekt, aktivitet og hva du vil oppnå. Følg kalorier, makroer, næringsstoffer og vekt i tydelige grafer."
+   ],
+   [
+    "SIKKERHETSKOPI OG SYNKRONISERING",
+    "Logg inn med Google eller Apple for å ta vare på dagboken og bruke den på flere enheter."
+   ]
+  ],
+  "app": {
+   "monthly": "Månedlig",
+   "sixMonth": "6 måneder",
+   "annual": "Årlig",
+   "billedSix": "faktureres hver 6. måned",
+   "billedAnnual": "faktureres én gang i året",
+   "best": "BEST VERDI",
+   "save": "spar {percent} %",
+   "perMonth": "{price} / mnd",
+   "terms": "Bruksvilkår",
+   "privacy": "Personvernerklæring",
+   "del": "Slett konto"
+  }
+ },
+ "fi": {
+  "title": "Micro Macro Kalorilaskuri AI",
+  "short": "Tekoälyn kalorilaskuri: seuraa makroja, vitamiineja ja kivennäisaineita.",
+  "sections": [
+   [
+    "KIRJAA KUVALLA",
+    "Ota kuva ateriasta: tekoäly tunnistaa ainekset ja arvioi kalorit, makrot ja ravintoaineet. Tarkista ja korjaa tulos ennen kuin lisäät sen päiväkirjaan."
+   ],
+   [
+    "YLI 40 RAVINTOAINETTA",
+    "Vitamiinit, kivennäisaineet, aminohapot, omega-3 ja omega-6: vertaa saantiasi omiin tavoitteisiisi ja huomaa mahdolliset puutteet."
+   ],
+   [
+    "MUUTAKIN KUIN RUOKAA",
+    "Arvioi, paljonko D-vitamiinia ihosi tuottaa auringossa sijainnin, ihotyypin ja ulkona vietetyn ajan mukaan. Myös hanaveden kalsium, magnesium ja muut kivennäisaineet lasketaan mukaan."
+   ],
+   [
+    "MUKAUTETTU ALUEELLESI",
+    "Ruoka ei ole kaikkialla samanlaista. Micro Macro huomioi alueelliset erot tietyissä ravintoaineissa, elintarvikkeiden täydentämisessä ja juomavedessä."
+   ],
+   [
+    "TÄYTÄ AUKOT",
+    "Löydä ruoat, joissa on eniten tarvitsemiasi vitamiineja ja kivennäisaineita."
+   ],
+   [
+    "YMMÄRRÄ IMEYTYMINEN",
+    "Katso arvioitu kivennäisaineiden imeytyminen, antiravintoaineet, aminohapot, kivennäisaineiden suhteet sekä omega-3:n ja omega-6:n tasapaino."
+   ],
+   [
+    "OMA ATERIASUUNNITELMA",
+    "Suunnittele viikkosi kalori-, makro- ja ravintoainetavoitteidesi mukaan."
+   ],
+   [
+    "RUOKATIETOKANTA",
+    "Lähes 8 000 ruokaa USDA:n ravintotiedoilla. Jos ruokalaji puuttuu, tekoäly kokoaa sen ainesosista."
+   ],
+   [
+    "TAVOITTEET JA EDISTYMINEN",
+    "Tavoitteet iän, painon, aktiivisuuden ja päämäärän mukaan. Seuraa kaloreita, makroja, ravintoaineita ja painoa selkeistä kaavioista."
+   ],
+   [
+    "VARMUUSKOPIOINTI JA SYNKRONOINTI",
+    "Kirjaudu Googlella tai Applella, niin päiväkirjasi säilyy ja toimii useilla laitteilla."
+   ]
+  ],
+  "app": {
+   "monthly": "Kuukausi",
+   "sixMonth": "6 kuukautta",
+   "annual": "Vuosi",
+   "billedSix": "laskutetaan 6 kuukauden välein",
+   "billedAnnual": "laskutetaan kerran vuodessa",
+   "best": "PARAS HINTA",
+   "save": "säästä {percent} %",
+   "perMonth": "{price} / kk",
+   "terms": "Käyttöehdot",
+   "privacy": "Tietosuojakäytäntö",
+   "del": "Poista tili"
+  }
+ }
+}
